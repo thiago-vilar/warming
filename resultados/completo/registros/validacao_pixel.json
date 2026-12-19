@@ -1,0 +1,1082 @@
+[
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 22.505558994130855
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 8.16856170354907
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 8.658284437996397
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 26.62149572670909
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 74.06769782066579
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 41.68278828032685
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.07292458048998257,
+    "área com RPSS > 0 sob o nulo (%)": 36.84026419336103
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.03372472011456278,
+    "área com RPSS > 0 sob o nulo (%)": 26.99242978051511
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.11776303770186089,
+    "área com RPSS > 0 sob o nulo (%)": 40.61364560519023
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 13.375848712466299
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 31.18413008548345
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 5.002396727579711
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 29.459353270143108
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 46.49909341854052
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 34.250109113744735
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 43.99384215091907
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 23.22174813006182
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 55.10028745976525
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 41.39535129202863
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 20.284285290383114
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 27.44404943113247
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 34.44589257699363
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 62.05864509618695
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 32.075495506622666
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 33.04079615919131
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 23.53579050446367
+  },
+  {
+    "deslocamento (meses)": 24,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 48.024270904707784
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 74.32470181571753
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 63.33856979983574
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 37.48680695784296
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 47.794877709318385
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 31.384530456223988
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 41.18331279568096
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.13065475925421846,
+    "área com RPSS > 0 sob o nulo (%)": 38.10174508853602
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.1445636504556216,
+    "área com RPSS > 0 sob o nulo (%)": 37.81592092728059
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.024484567201331173,
+    "área com RPSS > 0 sob o nulo (%)": 44.699443689615684
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 47.226255154362164
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 60.11960200186327
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 42.69106845106777
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 62.13751657289397
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 39.90674315193311
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 59.07805421629325
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 26.03987281828185
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 28.445358821658832
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 29.82463334967835
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 46.32760339265896
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 38.96189766020274
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 25.31685672378903
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 39.45332288025112
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 22.060384974759646
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 31.1398748264968
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.6056988842406127,
+    "área com RPSS > 0 sob o nulo (%)": 18.07582853949445
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.8428501757006273,
+    "área com RPSS > 0 sob o nulo (%)": 24.983849663911588
+  },
+  {
+    "deslocamento (meses)": 153,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.45770343881006237,
+    "área com RPSS > 0 sob o nulo (%)": 49.992492207875216
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 3.5718296962905822
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 35.45914305390909
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 37.30030504701879
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 27.39514031478222
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 20.23640379281859
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 37.90375094066286
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 33.070340115852154
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 29.578821079989503
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 41.82204602432926
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 9.471114284727443
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 64.78095926876011
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 52.08183424583341
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 15.988454728771078
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 16.921439005178552
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 26.99946079002673
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 29.017623281719725
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 3.380419448709972
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 34.65853561652901
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 8.220538570513495
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 29.701859538490385
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 34.116959270754855
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 27.13270767397691
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 35.34845308754835
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 31.37654365005904
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 35.00367904588465
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 57.37177100416631
+  },
+  {
+    "deslocamento (meses)": 282,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 34.02627654006579
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 37.855931090947756
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 44.85685127661282
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 51.99358999436271
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 30.270167887211926
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 33.02210330294061
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 32.583374230307
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 43.091546265262075
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 41.52364297060503
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 43.16884676985283
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 77.40866310313086
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 50.08843521867948
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 75.73280979962266
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 43.964638619998055
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 29.421612327484024
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 31.721561586270496
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 60.46434960327923
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 46.35612091062938
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 53.94370212642084
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 22.39560404632695
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 29.37259880430191
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 46.08311263606699
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 27.34248884181496
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 34.751498518111056
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 15.179882801313427
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.14299708429068725,
+    "área com RPSS > 0 sob o nulo (%)": 44.572537328074205
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 1.151215941415492,
+    "área com RPSS > 0 sob o nulo (%)": 33.04479798319899
+  },
+  {
+    "deslocamento (meses)": 411,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 38.075629719715046
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 71.81278645551268
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 52.666036940195774
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 67.56061962856188
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 41.91755652913587
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 54.0475269605053
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 54.44830700672307
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "NNEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 48.77232635330625
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "INEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 49.933091338241155
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "ENEB",
+    "caso": "ano",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 40.023144320369624
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 40.679553800851764
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 52.12301791476355
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 45.731599757575346
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 47.23225524329918
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 42.82178495968899
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 52.05156514012145
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "NNEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 26.991135387829846
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "INEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 29.136258901915742
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "ENEB",
+    "caso": "chuvosa",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 31.24840053629486
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 68.8838206861433
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 42.97101436038225
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "NINO3.4",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 80.26085070864977
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 26.531112542490934
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 62.2984139910693
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "TSA",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 52.13322606816721
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "NNEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 40.399442897180016
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "INEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 49.29880691447848
+  },
+  {
+    "deslocamento (meses)": 540,
+    "alvo": "ENEB",
+    "caso": "seca",
+    "índice": "AMM",
+    "área com ganho significativo sob o nulo (%)": 0.0,
+    "área com RPSS > 0 sob o nulo (%)": 46.92539750742275
+  }
+]

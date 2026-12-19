@@ -1,0 +1,19 @@
+﻿alvo,caso,papel,anos,meses,pixels do alvo,meses em Q1,meses em Q2,meses em Q3,meses em Q4,hash
+NNEB,ano hidrológico,treino,1981–2010 (30),360,22127,84,96,84,96,c5b5d89abc3a
+NNEB,ano hidrológico,teste,2011–2025 (15),180,22127,46,58,37,39,3082bc4eef7b
+NNEB,estação chuvosa,treino,1981–2010 (30),150,22127,35,40,35,40,a3a43305edcb
+NNEB,estação chuvosa,teste,2011–2025 (15),75,22127,17,20,23,15,3d0df61669f0
+NNEB,estação seca,treino,1981–2010 (30),210,22127,49,56,49,56,bdb0ec98cfef
+NNEB,estação seca,teste,2011–2025 (15),105,22127,29,38,14,24,a0088ba0d295
+INEB,ano hidrológico,treino,1981–2009 (29),348,21179,82,92,81,93,930720de4017
+INEB,ano hidrológico,teste,2011–2024 (14),168,21179,57,34,42,35,c2af7ecb9ad3
+INEB,estação chuvosa,treino,1981–2009 (29),174,21179,41,46,40,47,9d9c6b624601
+INEB,estação chuvosa,teste,2011–2024 (14),84,21179,29,12,22,21,0feb172a5a34
+INEB,estação seca,treino,1981–2009 (29),174,21179,41,46,41,46,85036b4603b1
+INEB,estação seca,teste,2011–2024 (14),84,21179,28,22,20,14,97b83fb83478
+ENEB,ano hidrológico,treino,1981–2009 (29),348,8717,82,93,82,91,f2fcf12193b1
+ENEB,ano hidrológico,teste,2011–2024 (14),168,8717,47,45,43,33,bad359f1d9eb
+ENEB,estação chuvosa,treino,1981–2009 (29),145,8717,34,39,35,37,57e10c7afa4d
+ENEB,estação chuvosa,teste,2011–2024 (14),70,8717,18,23,15,14,ebed2646a892
+ENEB,estação seca,treino,1981–2009 (29),203,8717,48,54,47,54,f7409a722a8a
+ENEB,estação seca,teste,2011–2024 (14),98,8717,29,22,28,19,b2c04593dada

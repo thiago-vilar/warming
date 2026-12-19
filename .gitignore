@@ -1,0 +1,30 @@
+# environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# input data: downloaded by the notebook from the original sources; only the record is published
+dados/*
+!dados/registro.json
+
+# resume files and local run logs
+*.tmp
+*.invalido
+*.bak
+nbconvert_*.log
+resultados/*/pixels/parcial_*
+
+# pilots: code checks, not study results
+resultados/piloto/
+climate_piloto.ipynb
+conferencia_publicacao_piloto.md
+
+# earlier local runs
+resultados_*/
+climate_executado_*.ipynb
+
+# local pipeline log and local copy of the executed notebook
+executar_tudo.log
+climate_executado.ipynb
+acompanhar.py

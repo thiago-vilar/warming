@@ -1,0 +1,29 @@
+{
+  "entrada": {
+    "entrada": "pontual",
+    "sazonal": false,
+    "filtro": "bruto"
+  },
+  "janela": "fixa",
+  "modelos": {
+    "Ridge": {
+      "penalidade_por_mes": 0.5
+    },
+    "Random Forest": {
+      "profundidade": 1,
+      "folha": 0.05,
+      "arvores": 500
+    },
+    "Rede neural": {
+      "oculta": 4,
+      "decaimento": 3.0,
+      "passagens": 300,
+      "ativacao": "tanh",
+      "taxa": 0.01
+    }
+  },
+  "redes": 10,
+  "validacao_cruzada": {
+    "anos_fora": 3
+  }
+}

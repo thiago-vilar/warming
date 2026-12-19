@@ -1,0 +1,17 @@
+﻿item,escolha
+"entrada (Ridge, Random Forest, rede neural)",índice em L*
+interação com o mês do ano,não
+filtro do índice,bruto
+dispositivo das redes e da Random Forest,cuda (Quadro T1000 with Max-Q Design)
+treino,"único, com os anos hidrológicos inteiros de jan/1981–dez/2010"
+validação cruzada (Seção 4),"deixando 3 anos de fora (o previsto e um de cada lado), climatologia, quartis e L* refeitos em cada rodada"
+redes por previsão (rede neural),10
+hiperparâmetros: Ridge,"{""penalidade_por_mes"": 0.5}"
+hiperparâmetros: Random Forest,"{""profundidade"": 1, ""folha"": 0.05, ""arvores"": 500}"
+hiperparâmetros: Rede neural,"{""oculta"": 4, ""decaimento"": 3.0, ""passagens"": 300, ""ativacao"": ""tanh"", ""taxa"": 0.01}"
+cortes (NNEB): treino final,01/1981–12/2010 (30 anos)
+cortes (NNEB): teste,01/2011–12/2025 (15 anos)
+cortes (INEB): treino final,11/1981–10/2010 (29 anos)
+cortes (INEB): teste,11/2011–10/2025 (14 anos)
+cortes (ENEB): treino final,03/1981–02/2010 (29 anos)
+cortes (ENEB): teste,03/2011–02/2025 (14 anos)

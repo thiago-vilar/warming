@@ -1,0 +1,39 @@
+{
+  "assinatura": "31187acb48a30e1aa7a8b416e8110ae6d1ed3a0e2cc910fc0db6bc8603865cdb",
+  "codigo": "107cc817621a2f28fb1f78cf37228b968f5db0660368eab0c94990617eb68b62",
+  "configuracao": "c4774f1a2a02a8801ed7ea2957a52f99362ac49a5a3cdcc861ecfdda1b7ceba3",
+  "versoes": {
+    "python": "3.13.15",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.14.1+cu126",
+    "xarray": "2026.9.0",
+    "h5netcdf": "1.8.1",
+    "h5py": "3.16.0",
+    "fsspec": "2026.9.0",
+    "aiohttp": "3.14.5",
+    "requests": "2.34.2",
+    "matplotlib": "3.11.2",
+    "geopandas": "1.2.0",
+    "pyogrio": "0.13.0",
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0",
+    "tqdm": "4.70.1",
+    "pillow": "12.3.0",
+    "sistema": "Windows AMD64",
+    "dispositivo": "cuda",
+    "placa": "Quadro T1000 with Max-Q Design",
+    "threads": {
+      "pytorch (intra-op)": 10,
+      "pytorch (inter-op)": 6,
+      "BLAS e OpenMP": "openblas 10; openmp 1; openmp 10; openmp 12",
+      "processos paralelos (joblib)": 10
+    }
+  },
+  "modo": "completo",
+  "dados": "f636abc3aa900ce967c524e5ef27bad7f23716c68909894e0810c02a1ec2a784"
+}

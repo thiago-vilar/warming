@@ -1,0 +1,35 @@
+{
+  "metodo": "Climatologia",
+  "versao": "N-NINO3.4",
+  "defasagem": 7,
+  "limites_de_fase": [
+    -1.0404137490825829,
+    0.7397315146929878
+  ],
+  "meses_por_fase": [
+    70,
+    208,
+    70
+  ],
+  "frequencias": [
+    [
+      0.1429,
+      0.2571,
+      0.2,
+      0.4
+    ],
+    [
+      0.2356,
+      0.2596,
+      0.2596,
+      0.2452
+    ],
+    [
+      0.3286,
+      0.2857,
+      0.1857,
+      0.2
+    ]
+  ],
+  "hash_teste": "c2af7ecb9ad35db271ee3efdc145052bdf53ee789532f71b09ce3fd4e0cc916e"
+}

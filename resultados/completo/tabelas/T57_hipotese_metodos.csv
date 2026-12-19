@@ -1,0 +1,82 @@
+﻿método,alvo,caso,índice,L* (meses),RPSS sobre o modelo sem índice (%),IC95 inferior,IC95 superior,p (nulo),q,hipótese sustentada,acerto (%),ROC muito seco,ROC muito chuvoso,ganho de L* sobre L1 (p.p.),q (L* − L1),teste por deslocamento (Ridge),veredito
+Ridge,NNEB,ano hidrológico,NINO3.4,4,3.31861,-2.47833,9.98911,0.023166,0.169402,True,31.6667,0.614049,0.617294,-0.668529,0.888501,compatível com 5 %,sustentada
+Ridge,NNEB,ano hidrológico,TSA,1,0.464765,-6.63153,6.8642,0.295367,0.955598,False,27.7778,0.594338,0.63557,,,acima de 5 %,não detectada
+Ridge,NNEB,ano hidrológico,AMM,1,-0.315092,-2.61066,2.1436,0.482625,1,False,25,0.561324,0.460356,,,compatível com 5 %,não detectada
+Ridge,NNEB,estação chuvosa,NINO3.4,1,-2.33302,-13.5156,8.55287,0.868726,1,False,25.3333,0.531947,0.572222,,,compatível com 5 %,não detectada
+Ridge,NNEB,estação chuvosa,TSA,2,4.32477,-6.07461,15.4315,0.0250965,0.169402,True,34.6667,0.627789,0.695556,-1.32904,0.849557,compatível com 5 %,sustentada
+Ridge,NNEB,estação chuvosa,AMM,1,-3.18737,-9.73379,2.92744,0.862934,1,False,21.3333,0.501521,0.406111,,,compatível com 5 %,não detectada
+Ridge,NNEB,estação seca,NINO3.4,4,9.45806,1.98058,15.2635,0.0019305,0.0521236,True,35.2381,0.70667,0.69856,1.28801,0.849557,compatível com 5 %,sustentada
+Ridge,NNEB,estação seca,TSA,1,-2.3145,-8.57919,3.92407,0.893822,1,False,24.7619,0.510436,0.566101,,,acima de 5 %,não detectada
+Ridge,NNEB,estação seca,AMM,4,0.801437,-2.50848,4.12925,0.256757,0.955598,False,32.381,0.550363,0.61394,0.0300467,0.985352,compatível com 5 %,não detectada
+Ridge,INEB,ano hidrológico,NINO3.4,7,-1.76199,-3.3936,-0.436177,0.986486,1,False,21.4286,0.490833,0.434801,-2.08098,0.164246,compatível com 5 %,não detectada
+Ridge,INEB,ano hidrológico,TSA,12,-2.10516,-3.57329,-0.777681,0.998069,1,False,22.619,0.392208,0.396778,-2.13155,0.098877,acima de 5 %,não detectada
+Ridge,INEB,ano hidrológico,AMM,1,0.240214,-1.23612,1.62482,0.318533,0.955598,False,27.9762,0.543227,0.435983,,,compatível com 5 %,não detectada
+Ridge,INEB,estação chuvosa,NINO3.4,1,-0.287175,-3.1985,3.47886,0.631274,1,False,29.7619,0.529467,0.507937,,,compatível com 5 %,não detectada
+Ridge,INEB,estação chuvosa,TSA,4,0.739519,-2.3883,4.32011,0.0733591,0.396139,False,29.7619,0.504075,0.576342,0.798444,0.849557,compatível com 5 %,não detectada
+Ridge,INEB,estação chuvosa,AMM,4,-1.85743,-3.64754,0.0898427,0.92471,1,False,22.619,0.380564,0.415722,-1.85568,0.180908,compatível com 5 %,não detectada
+Ridge,INEB,estação seca,NINO3.4,10,-4.04939,-6.48515,-1.58754,0.976834,1,False,19.0476,0.438457,0.4,-4.48887,0.164246,compatível com 5 %,não detectada
+Ridge,INEB,estação seca,TSA,12,-2.30081,-3.18582,-1.22851,0.84556,1,False,14.2857,0.378508,0.221939,-2.54594,0.0241699,acima de 5 %,não detectada
+Ridge,INEB,estação seca,AMM,2,-1.26842,-6.4435,4.02641,0.590734,1,False,28.5714,0.590242,0.433163,-1.48942,0.613696,acima de 5 %,não detectada
+Ridge,ENEB,ano hidrológico,NINO3.4,6,0.0875552,-2.46685,3.23941,0.310811,0.955598,False,23.8095,0.505627,0.604489,-1.50713,0.622226,compatível com 5 %,não detectada
+Ridge,ENEB,ano hidrológico,TSA,8,-5.27813,-10.4454,-0.627572,1,1,False,22.0238,0.493318,0.546689,-5.84083,0.180908,acima de 5 %,não detectada
+Ridge,ENEB,ano hidrológico,AMM,2,-0.52355,-1.72317,0.55319,0.617761,1,False,24.4048,0.544575,0.416835,-0.0551967,0.985352,compatível com 5 %,não detectada
+Ridge,ENEB,estação chuvosa,NINO3.4,1,-1.50202,-8.51795,6.30981,0.640927,1,False,24.2857,0.419338,0.651148,,,acima de 5 %,não detectada
+Ridge,ENEB,estação chuvosa,TSA,8,-2.16875,-7.84076,3.82801,0.752896,1,False,27.1429,0.606838,0.63648,-4.28136,0.595184,acima de 5 %,não detectada
+Ridge,ENEB,estação chuvosa,AMM,1,-3.36881,-6.36348,-1.35465,0.8861,1,False,18.5714,0.51015,0.311224,,,compatível com 5 %,não detectada
+Ridge,ENEB,estação seca,NINO3.4,10,1.74585,-1.25947,4.51574,0.0250965,0.169402,False,29.5918,0.587206,0.595603,0.153292,0.985352,acima de 5 %,inconclusiva (sensível à tendência)
+Ridge,ENEB,estação seca,TSA,7,-6.27115,-12.4442,-0.354699,1,1,False,28.5714,0.395052,0.519654,-6.27793,0.211251,acima de 5 %,não detectada
+Ridge,ENEB,estação seca,AMM,7,-1.83113,-4.96957,1.19954,0.816602,1,False,30.6122,0.470015,0.379081,-1.84687,0.613696,compatível com 5 %,não detectada
+Random Forest,NNEB,ano hidrológico,NINO3.4,4,-1.47163,-10.5428,6.93589,0.679537,0.998069,False,34.4444,0.60683,0.603746,-3.67203,0.663912,compatível com 5 %,não detectada
+Random Forest,NNEB,ano hidrológico,TSA,1,0.123976,-5.31769,5.33013,0.318533,0.998069,False,26.6667,0.574059,0.598291,,,acima de 5 %,não detectada
+Random Forest,NNEB,ano hidrológico,AMM,1,0.538147,-1.36875,2.61412,0.121622,0.820946,False,30,0.578034,0.465085,,,compatível com 5 %,não detectada
+Random Forest,NNEB,estação chuvosa,NINO3.4,1,-8.40381,-22.549,5.97194,0.903475,0.998069,False,22.6667,0.526876,0.568889,,,compatível com 5 %,não detectada
+Random Forest,NNEB,estação chuvosa,TSA,2,2.93968,-5.51081,10.7131,0.03861,0.521236,True,33.3333,0.633367,0.690556,-3.67335,0.396826,compatível com 5 %,sustentada
+Random Forest,NNEB,estação chuvosa,AMM,1,-1.12876,-5.8683,4.2854,0.432432,0.998069,False,25.3333,0.496957,0.416111,,,compatível com 5 %,não detectada
+Random Forest,NNEB,estação seca,NINO3.4,4,7.08953,1.51999,13.4954,0.0019305,0.0521236,True,39.0476,0.695554,0.679012,-1.68352,0.840454,compatível com 5 %,sustentada
+Random Forest,NNEB,estação seca,TSA,1,-2.10596,-6.99736,2.57061,0.708494,0.998069,False,24.7619,0.509074,0.564558,,,acima de 5 %,não detectada
+Random Forest,NNEB,estação seca,AMM,4,0.833498,-3.39983,4.90679,0.200772,0.998069,False,29.5238,0.453947,0.61214,-0.144798,0.995117,compatível com 5 %,não detectada
+Random Forest,INEB,ano hidrológico,NINO3.4,7,-2.39005,-4.92738,-0.0461788,0.915058,0.998069,False,18.4524,0.493678,0.439313,-2.09312,0.211377,compatível com 5 %,não detectada
+Random Forest,INEB,ano hidrológico,TSA,12,0.0356041,-0.774485,1.28886,0.239382,0.998069,False,16.6667,0.578473,0.421267,0.00438124,0.995117,acima de 5 %,não detectada
+Random Forest,INEB,ano hidrológico,AMM,1,0.903368,-1.23861,2.77126,0.0694981,0.625483,False,29.1667,0.542121,0.458647,,,compatível com 5 %,não detectada
+Random Forest,INEB,estação chuvosa,NINO3.4,1,-2.51611,-6.53151,1.9342,0.893822,0.998069,False,26.1905,0.525705,0.506047,,,compatível com 5 %,não detectada
+Random Forest,INEB,estação chuvosa,TSA,4,-3.14902,-12.7295,8.6085,0.938224,0.998069,False,22.619,0.534796,0.588057,-2.34681,0.776367,compatível com 5 %,não detectada
+Random Forest,INEB,estação chuvosa,AMM,4,-5.16404,-9.48592,-0.310053,0.974903,0.998069,False,19.0476,0.389655,0.426682,-5.47071,0.211377,compatível com 5 %,não detectada
+Random Forest,INEB,estação seca,NINO3.4,10,-8.83852,-13.8655,-4.19339,0.998069,0.998069,False,23.8095,0.449936,0.405612,-8.89072,0.211377,compatível com 5 %,não detectada
+Random Forest,INEB,estação seca,TSA,12,-3.13268,-5.64341,-0.868375,0.714286,0.998069,False,13.0952,0.536352,0.237245,-2.6113,0.211377,acima de 5 %,não detectada
+Random Forest,INEB,estação seca,AMM,2,-3.16533,-9.53325,3.12197,0.683398,0.998069,False,21.4286,0.596301,0.445918,-3.17436,0.216902,acima de 5 %,não detectada
+Random Forest,ENEB,ano hidrológico,NINO3.4,6,-0.5457,-4.10284,3.88651,0.438224,0.998069,False,26.1905,0.505011,0.604153,-1.23629,0.766218,compatível com 5 %,não detectada
+Random Forest,ENEB,ano hidrológico,TSA,8,-4.27598,-7.6678,-0.967316,0.971042,0.998069,False,20.8333,0.500703,0.526599,-4.16548,0.211377,acima de 5 %,não detectada
+Random Forest,ENEB,ano hidrológico,AMM,2,-1.09241,-2.91713,0.374451,0.611969,0.998069,False,23.2143,0.545191,0.440965,0.955326,0.396826,compatível com 5 %,não detectada
+Random Forest,ENEB,estação chuvosa,NINO3.4,1,-7.7532,-19.8164,2.97395,0.938224,0.998069,False,22.8571,0.417201,0.646046,,,acima de 5 %,não detectada
+Random Forest,ENEB,estação chuvosa,TSA,8,-4.87003,-11.7356,1.11544,0.880309,0.998069,False,21.4286,0.600427,0.648597,-7.20949,0.2612,acima de 5 %,não detectada
+Random Forest,ENEB,estação chuvosa,AMM,1,-10.5056,-21.2581,-2.59996,0.907336,0.998069,False,22.8571,0.481838,0.316327,,,compatível com 5 %,não detectada
+Random Forest,ENEB,estação seca,NINO3.4,10,-2.94161,-10.207,4.29173,0.77027,0.998069,False,22.449,0.57971,0.588608,-4.41805,0.582092,acima de 5 %,não detectada
+Random Forest,ENEB,estação seca,TSA,7,-2.83538,-7.70304,2.36327,0.866795,0.998069,False,23.4694,0.415792,0.537642,-2.04933,0.501975,acima de 5 %,não detectada
+Random Forest,ENEB,estação seca,AMM,7,-6.6012,-14.104,0.0396378,0.972973,0.998069,False,18.3673,0.474263,0.380413,-7.19952,0.216902,compatível com 5 %,não detectada
+Rede neural,NNEB,ano hidrológico,NINO3.4,4,3.37805,-2.36295,9.60327,0.0173745,0.225869,True,32.7778,0.614049,0.617294,-0.348697,0.91193,compatível com 5 %,sustentada
+Rede neural,NNEB,ano hidrológico,TSA,1,-0.0289094,-7.35972,6.27043,0.478764,1,False,28.8889,0.594338,0.63557,,,acima de 5 %,não detectada
+Rede neural,NNEB,ano hidrológico,AMM,1,-0.305563,-2.33215,2.40954,0.349421,1,False,25.5556,0.561324,0.460356,,,compatível com 5 %,não detectada
+Rede neural,NNEB,estação chuvosa,NINO3.4,1,-3.1847,-14.416,7.32632,0.859073,1,False,21.3333,0.531947,0.572222,,,compatível com 5 %,não detectada
+Rede neural,NNEB,estação chuvosa,TSA,2,3.5003,-7.32852,13.5368,0.0250965,0.225869,True,32,0.627789,0.695556,-1.82869,0.668814,compatível com 5 %,sustentada
+Rede neural,NNEB,estação chuvosa,AMM,1,-2.77002,-8.27882,3.00645,0.781853,1,False,21.3333,0.501521,0.406111,,,compatível com 5 %,não detectada
+Rede neural,NNEB,estação seca,NINO3.4,4,9.02283,2.68963,14.512,0.0019305,0.0521236,True,40,0.70667,0.69856,1.15499,0.805298,compatível com 5 %,sustentada
+Rede neural,NNEB,estação seca,TSA,1,-2.99197,-9.69689,3.00627,0.870656,1,False,26.6667,0.510436,0.566101,,,acima de 5 %,não detectada
+Rede neural,NNEB,estação seca,AMM,4,1.05062,-3.4255,5.92356,0.237452,0.915885,False,34.2857,0.550363,0.61394,0.153568,0.930725,compatível com 5 %,não detectada
+Rede neural,INEB,ano hidrológico,NINO3.4,7,-1.95675,-3.82764,-0.467166,0.938224,1,False,18.4524,0.490833,0.434801,-1.94752,0.19812,compatível com 5 %,não detectada
+Rede neural,INEB,ano hidrológico,TSA,12,-1.60222,-2.5681,-0.718101,0.874517,1,False,18.4524,0.385728,0.396778,-1.43454,0.19812,acima de 5 %,não detectada
+Rede neural,INEB,ano hidrológico,AMM,1,0.416611,-1.30953,1.9312,0.200772,0.912162,False,26.1905,0.543227,0.435983,,,compatível com 5 %,não detectada
+Rede neural,INEB,estação chuvosa,NINO3.4,1,-0.650589,-4.0368,3.31512,0.610039,1,False,23.8095,0.529467,0.507937,,,compatível com 5 %,não detectada
+Rede neural,INEB,estação chuvosa,TSA,4,0.397164,-2.81524,4.05724,0.202703,0.912162,False,22.619,0.504075,0.576342,2.89383,0.298584,compatível com 5 %,não detectada
+Rede neural,INEB,estação chuvosa,AMM,4,-3.00292,-5.96801,0.394291,0.934363,1,False,19.0476,0.380564,0.415722,-3.03394,0.19812,compatível com 5 %,não detectada
+Rede neural,INEB,estação seca,NINO3.4,10,-4.96312,-7.87348,-2.02593,0.947876,1,False,20.2381,0.438457,0.4,-5.37128,0.19812,compatível com 5 %,não detectada
+Rede neural,INEB,estação seca,TSA,12,-3.62977,-5.273,-1.85685,0.870656,1,False,14.2857,0.621492,0.221939,-3.95149,0.0769043,acima de 5 %,não detectada
+Rede neural,INEB,estação seca,AMM,2,-1.5114,-7.00654,3.79316,0.509653,1,False,22.619,0.590242,0.433163,-2.03945,0.295532,acima de 5 %,não detectada
+Rede neural,ENEB,ano hidrológico,NINO3.4,6,-0.175879,-3.14204,3.6741,0.405405,1,False,25,0.505627,0.604489,-1.92356,0.538147,compatível com 5 %,não detectada
+Rede neural,ENEB,ano hidrológico,TSA,8,-4.25801,-7.83273,-0.59377,1,1,False,21.4286,0.493318,0.546689,-4.39124,0.19812,acima de 5 %,não detectada
+Rede neural,ENEB,ano hidrológico,AMM,2,-0.855879,-2.37347,0.41582,0.669884,1,False,19.6429,0.544575,0.416835,0.333742,0.740008,compatível com 5 %,não detectada
+Rede neural,ENEB,estação chuvosa,NINO3.4,1,-0.540353,-6.99188,6.45366,0.444015,1,False,28.5714,0.419338,0.651148,,,acima de 5 %,não detectada
+Rede neural,ENEB,estação chuvosa,TSA,8,-2.24734,-7.37792,2.76855,0.681467,1,False,25.7143,0.606838,0.63648,-4.0575,0.393311,acima de 5 %,não detectada
+Rede neural,ENEB,estação chuvosa,AMM,1,-6.58899,-11.665,-3.11439,0.916988,1,False,18.5714,0.51015,0.311224,,,compatível com 5 %,não detectada
+Rede neural,ENEB,estação seca,NINO3.4,10,1.26762,-2.71222,4.89068,0.0579151,0.390927,False,22.449,0.587206,0.595603,-0.523146,0.91193,acima de 5 %,não detectada
+Rede neural,ENEB,estação seca,TSA,7,-6.41822,-11.7613,-0.44793,0.976834,1,False,23.4694,0.395052,0.519654,-5.64184,0.218157,acima de 5 %,não detectada
+Rede neural,ENEB,estação seca,AMM,7,-2.60177,-6.45122,0.884097,0.805019,1,False,20.4082,0.470015,0.379081,-2.60682,0.384082,compatível com 5 %,não detectada

@@ -109,7 +109,7 @@ To run only the notebook:
 - **Progress:** the terminal shows the expected completion of each section every hour.
 - **Resuming:** Ctrl+C interrupts, and the same command resumes where it stopped. Stored files are reused only if data values, code, configuration, library versions and execution environment are the same.
 - **GPU:** the neural networks and the Random Forest run on a CUDA GPU; without one, the run stops before starting. Ridge, correlations and tests run on the CPU at low priority, leaving 2 cores free.
-- **Time:** the full study took about 14 h on the reference machine (pixel analysis 8 h 29 min; model comparison and validity checks 4 h 05 min).
+- **Time:** the full study took about 13 h on the reference machine (pixel analysis 8 h 26 min; model comparison and validity checks 3 h 41 min; table T71).
 
 ## Randomness
 

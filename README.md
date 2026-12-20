@@ -1,5 +1,7 @@
 # warming
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25462270.svg)](https://doi.org/10.5281/zenodo.25462270)
+
 Ocean indices (NINO3.4, TSA and AMM) and monthly quartile forecasts of rainfall in Northeast Brazil: assessed lags, cross-validation and three machine learning models (Ridge regression, Random Forest and a dense neural network).
 
 This repository holds the notebook, the runner, the release check and the article scripts used to test whether lagged associations between three ocean indices and monthly CHIRPS rainfall in three regions of Northeast Brazil translate into out-of-sample monthly forecast skill. Each model is compared with the same model without the index. The notebook downloads all input data from the original sources, fixes every random seed and writes a SHA-256 manifest of its outputs.
@@ -130,4 +132,4 @@ The script checks nine points and writes the report to `release_check_full.md`: 
 
 ## Citation and licence
 
-Cite via `CITATION.cff`. The code is under the MIT licence, and the results under CC BY 4.0 (`LICENSE-RESULTS.md`).
+Cite the archived release: Vilar, T. C., Veleda, D. and Silva, T. L. V. (2026) *warming: ocean indices (NINO3.4, TSA and AMM) and monthly rainfall quartile forecasts in Northeast Brazil*, version 1.0.0. Zenodo. <https://doi.org/10.5281/zenodo.25462270> (see also `CITATION.cff`). The code is under the MIT licence, and the results under CC BY 4.0 (`LICENSE-RESULTS.md`).

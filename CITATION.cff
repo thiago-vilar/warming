@@ -28,7 +28,7 @@ license: MIT
 version: "1.0.0"
 date-released: "2026-12-20"
 repository-code: "https://github.com/thiago-vilar/warming"
-# doi: to be filled at release
+doi: "10.5281/zenodo.25462270"
 keywords:
   - "Northeast Brazil"
   - "monthly rainfall"

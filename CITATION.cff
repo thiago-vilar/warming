@@ -9,7 +9,7 @@ authors:
     email: "thiago.vilar@ufpe.br"
     orcid: "https://orcid.org/0009-0005-6181-5961"
   - family-names: "Veleda"
-    given-names: "Doris Regina Ayres"
+    given-names: "Doris"
     affiliation: "Department of Oceanography, Federal University of Pernambuco"
     orcid: "https://orcid.org/0000-0003-2103-5950"
   - family-names: "Silva"
@@ -17,8 +17,8 @@ authors:
     affiliation: "Department of Oceanography, Federal University of Pernambuco"
     orcid: "https://orcid.org/0000-0001-5326-4622"
 license: MIT
-# version: to be filled at release
-# date-released: to be filled at release
+version: "1.0.0"
+date-released: "2026-12-20"
 repository-code: "https://github.com/thiago-vilar/warming"
 # doi: to be filled at release
 keywords:

@@ -1,0 +1,46 @@
+﻿method,group,target,case,index,comparison,RPSS difference (p.p.),CI95 lower,CI95 upper,p,hit-rate difference (p.p.),CI95 lower (hit),CI95 upper (hit),p (hit),q (BH),p (null)
+Random Forest,A (hypothesis),NNEB,hydrological year,NINO3.4,L* − no index,-1.47163,-10.5428,6.93589,0.770142,2.22222,-3.88889,9.44444,0.703125,0.998069,0.679537
+Random Forest,C,NNEB,hydrological year,NINO3.4,L4 − L1,-3.67203,-12.8473,3.80298,0.479492,1.11111,-12.2222,12.7778,0.921875,0.663912,
+Random Forest,A (hypothesis),NNEB,hydrological year,TSA,L* − no index,0.123976,-5.31769,5.33013,0.962341,5,0.555556,11.1111,0.25,0.998069,0.318533
+Random Forest,A (hypothesis),NNEB,hydrological year,AMM,L* − no index,0.538147,-1.36875,2.61412,0.723145,-2.22222,-5.55556,1.11111,0.375,0.820946,0.121622
+Random Forest,A (hypothesis),NNEB,rainy season,NINO3.4,L* − no index,-8.40381,-22.549,5.97194,0.267456,2.66667,-12,17.3333,0.859375,0.998069,0.903475
+Random Forest,A (hypothesis),NNEB,rainy season,TSA,L* − no index,2.93968,-5.51081,10.7131,0.583923,6.66667,-6.66667,20,0.472656,0.521236,0.03861
+Random Forest,C,NNEB,rainy season,TSA,L2 − L1,-3.67335,-7.29294,-0.620604,0.220459,5.33333,-2.66667,12,0.40625,0.396826,
+Random Forest,A (hypothesis),NNEB,rainy season,AMM,L* − no index,-1.12876,-5.8683,4.2854,0.745422,5.33333,-8,18.6667,0.578613,0.998069,0.432432
+Random Forest,A (hypothesis),NNEB,dry season,NINO3.4,L* − no index,7.08953,1.51999,13.4954,0.102173,2.85714,-9.52381,17.1429,0.804688,0.0521236,0.0019305
+Random Forest,C,NNEB,dry season,NINO3.4,L4 − L1,-1.68352,-9.34583,6.36428,0.74707,0,-16.1905,17.1429,1,0.840454,
+Random Forest,A (hypothesis),NNEB,dry season,TSA,L* − no index,-2.10596,-6.99736,2.57061,0.402771,-11.4286,-30.4762,7.61905,0.293457,0.998069,0.708494
+Random Forest,A (hypothesis),NNEB,dry season,AMM,L* − no index,0.833498,-3.39983,4.90679,0.71405,6.66667,-0.952381,14.2857,0.291992,0.998069,0.200772
+Random Forest,C,NNEB,dry season,AMM,L4 − L1,-0.144798,-3.0868,2.89157,0.940735,-7.61905,-19.0476,5.71429,0.365234,0.995117,
+Random Forest,A (hypothesis),INEB,hydrological year,NINO3.4,L* − no index,-2.39005,-4.92738,-0.0461788,0.138184,-1.78571,-8.92857,5.95238,0.78125,0.998069,0.915058
+Random Forest,C,INEB,hydrological year,NINO3.4,L7 − L1,-2.09312,-3.51595,-0.728528,0.0428467,0.595238,-9.52381,11.9048,1,0.211377,
+Random Forest,A (hypothesis),INEB,hydrological year,TSA,L* − no index,0.0356041,-0.774485,1.28886,0.988281,-4.16667,-7.14286,-1.78571,0.0625,0.998069,0.239382
+Random Forest,C,INEB,hydrological year,TSA,L12 − L1,0.00438124,-1.13094,1.16632,0.995117,-5.35714,-12.5,1.19048,0.391602,0.995117,
+Random Forest,A (hypothesis),INEB,hydrological year,AMM,L* − no index,0.903368,-1.23861,2.77126,0.42395,8.33333,-1.78571,20.2381,0.281982,0.625483,0.0694981
+Random Forest,A (hypothesis),INEB,rainy season,NINO3.4,L* − no index,-2.51611,-6.53151,1.9342,0.25708,1.19048,-7.14286,10.7143,1,0.998069,0.893822
+Random Forest,A (hypothesis),INEB,rainy season,TSA,L* − no index,-3.14902,-12.7295,8.6085,0.542603,-2.38095,-11.9048,7.14286,0.875,0.998069,0.938224
+Random Forest,C,INEB,rainy season,TSA,L4 − L1,-2.34681,-10.3471,7.94071,0.646973,3.57143,-5.95238,14.2857,0.722656,0.776367,
+Random Forest,A (hypothesis),INEB,rainy season,AMM,L* − no index,-5.16404,-9.48592,-0.310053,0.0246582,-5.95238,-17.8571,5.95238,0.369141,0.998069,0.974903
+Random Forest,C,INEB,rainy season,AMM,L4 − L1,-5.47071,-10.7063,-0.216676,0.0294189,-7.14286,-22.619,5.95238,0.359375,0.211377,
+Random Forest,A (hypothesis),INEB,dry season,NINO3.4,L* − no index,-8.83852,-13.8655,-4.19339,0.012085,-2.38095,-13.0952,7.14286,0.875,0.998069,0.998069
+Random Forest,C,INEB,dry season,NINO3.4,L10 − L1,-8.89072,-14.2307,-4.00295,0.020874,2.38095,-10.7143,15.4762,0.859375,0.211377,
+Random Forest,A (hypothesis),INEB,dry season,TSA,L* − no index,-3.13268,-5.64341,-0.868375,0.0162354,-3.57143,-8.33333,0,0.5,0.998069,0.714286
+Random Forest,C,INEB,dry season,TSA,L12 − L1,-2.6113,-5.50324,0.142028,0.0587158,-5.95238,-10.7143,-1.19048,0.234375,0.211377,
+Random Forest,A (hypothesis),INEB,dry season,AMM,L* − no index,-3.16533,-9.53325,3.12197,0.438721,-4.7619,-16.6964,7.17262,0.71582,0.998069,0.683398
+Random Forest,C,INEB,dry season,AMM,L2 − L1,-3.17436,-6.3191,0.0695698,0.0843506,-3.57143,-10.7143,3.57143,0.453125,0.216902,
+Random Forest,A (hypothesis),ENEB,hydrological year,NINO3.4,L* − no index,-0.5457,-4.10284,3.88651,0.864014,-0.595238,-7.14286,5.95238,1,0.998069,0.438224
+Random Forest,C,ENEB,hydrological year,NINO3.4,L6 − L1,-1.23629,-3.94809,1.00436,0.595947,0.595238,-2.39583,3.57143,1,0.766218,
+Random Forest,A (hypothesis),ENEB,hydrological year,TSA,L* − no index,-4.27598,-7.6678,-0.967316,0.0709229,-5.95238,-20.8482,7.7381,0.402344,0.998069,0.971042
+Random Forest,C,ENEB,hydrological year,TSA,L8 − L1,-4.16548,-6.68837,-1.72667,0.0563965,-4.16667,-10.119,2.38095,0.433594,0.211377,
+Random Forest,A (hypothesis),ENEB,hydrological year,AMM,L* − no index,-1.09241,-2.91713,0.374451,0.396606,-3.57143,-10.7143,2.97619,0.461914,0.998069,0.611969
+Random Forest,C,ENEB,hydrological year,AMM,L2 − L1,0.955326,-0.566025,2.3824,0.209229,1.19048,-3.57143,5.35714,0.828125,0.396826,
+Random Forest,A (hypothesis),ENEB,rainy season,NINO3.4,L* − no index,-7.7532,-19.8164,2.97395,0.251465,-10,-27.1429,7.14286,0.373047,0.998069,0.938224
+Random Forest,A (hypothesis),ENEB,rainy season,TSA,L* − no index,-4.87003,-11.7356,1.11544,0.227417,-11.4286,-31.4286,8.57143,0.300293,0.998069,0.880309
+Random Forest,C,ENEB,rainy season,TSA,L8 − L1,-7.20949,-12.7135,-1.90304,0.116089,-15.7143,-25.7143,-4.28571,0.119141,0.2612,
+Random Forest,A (hypothesis),ENEB,rainy season,AMM,L* − no index,-10.5056,-21.2581,-2.59996,0.0368652,-10,-21.4286,1.42857,0.1875,0.998069,0.907336
+Random Forest,A (hypothesis),ENEB,dry season,NINO3.4,L* − no index,-2.94161,-10.207,4.29173,0.578247,3.06122,-6.12245,13.2653,0.6875,0.998069,0.77027
+Random Forest,C,ENEB,dry season,NINO3.4,L10 − L1,-4.41805,-11.3128,2.33774,0.388062,1.02041,-6.12245,9.18367,1,0.582092,
+Random Forest,A (hypothesis),ENEB,dry season,TSA,L* − no index,-2.83538,-7.70304,2.36327,0.267944,4.08163,1.02041,7.14286,0.3125,0.998069,0.866795
+Random Forest,C,ENEB,dry season,TSA,L7 − L1,-2.04933,-6.67197,2.39533,0.306763,2.04082,-10.2041,12.2449,0.861328,0.501975,
+Random Forest,A (hypothesis),ENEB,dry season,AMM,L* − no index,-6.6012,-14.104,0.0396378,0.120117,-1.02041,-9.18367,6.12245,1,0.998069,0.972973
+Random Forest,C,ENEB,dry season,AMM,L7 − L1,-7.19952,-13.0722,-2.02159,0.0742188,-9.18367,-18.3673,2.04082,0.265625,0.216902,

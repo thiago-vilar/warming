@@ -1,0 +1,65 @@
+{
+  "NNEB|year": {
+    "L*": {
+      "NINO3.4": 4,
+      "TSA": 1,
+      "AMM": 1
+    }
+  },
+  "NNEB|rainy": {
+    "L*": {
+      "NINO3.4": 1,
+      "TSA": 2,
+      "AMM": 1
+    }
+  },
+  "NNEB|dry": {
+    "L*": {
+      "NINO3.4": 4,
+      "TSA": 1,
+      "AMM": 4
+    }
+  },
+  "INEB|year": {
+    "L*": {
+      "NINO3.4": 7,
+      "TSA": 12,
+      "AMM": 1
+    }
+  },
+  "INEB|rainy": {
+    "L*": {
+      "NINO3.4": 1,
+      "TSA": 4,
+      "AMM": 4
+    }
+  },
+  "INEB|dry": {
+    "L*": {
+      "NINO3.4": 10,
+      "TSA": 12,
+      "AMM": 2
+    }
+  },
+  "ENEB|year": {
+    "L*": {
+      "NINO3.4": 6,
+      "TSA": 8,
+      "AMM": 2
+    }
+  },
+  "ENEB|rainy": {
+    "L*": {
+      "NINO3.4": 1,
+      "TSA": 8,
+      "AMM": 1
+    }
+  },
+  "ENEB|dry": {
+    "L*": {
+      "NINO3.4": 10,
+      "TSA": 7,
+      "AMM": 7
+    }
+  }
+}

@@ -1,0 +1,10 @@
+﻿method,block (years),median CI95 width (p.p.),combinations with CI95 above zero,combinations
+Ridge,2,6.80853,1,27
+Ridge,3,6.61262,1,27
+Ridge,4,6.63327,1,27
+Random Forest,2,10.8717,1,27
+Random Forest,3,10.0296,1,27
+Random Forest,4,9.08787,1,27
+Neural network,2,8.92157,1,27
+Neural network,3,7.45939,1,27
+Neural network,4,7.279,1,27

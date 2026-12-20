@@ -1,0 +1,4 @@
+﻿target,pixels,"useful, 0–1 tests (% of area)","doubtful, 2 tests (% of area)","suspect, 3–4 tests, flagged (% of area)",area with at least 1 imbalanced month (%)
+NNEB,22127,93.5744,2.50149,3.92408,0
+INEB,21179,96.882,1.46215,1.65587,0.0242658
+ENEB,8717,85.5008,4.47748,10.0217,0

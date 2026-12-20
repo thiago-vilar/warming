@@ -1,0 +1,30 @@
+﻿verification,result,detail
+regular monthly axis,ok,"540 months, 1981-01 to 2025-12"
+complete months in the reference and in the normal,ok,reference 360 months; normal 360 months
+non-negative rainfall,ok,minimum 0.00 mm
+indices without gaps,ok,1979-01 to 2025-12
+index × rainfall alignment,ok,index[24] = 1981-01; rainfall[0] = 1981-01
+NNEB: calendar (reference 1981–2010) equal to the one fixed in the cover,ok,"computed: jan, feb, mar, apr, may; fixed: jan, feb, mar, apr, may"
+NNEB: calendar of the 1991–2020 normal equal,ok,"jan, feb, mar, apr, may"
+NNEB: assigned pixels,ok,"22127 0.05° pixels; suspected of a break (flagged, kept): 3.9% of the area"
+NNEB: coverage of the polygon area,ok,1.0000
+NNEB: training and test years,ok,training 30 years; test 15 years
+NNEB: whole training in Jan/1981–Dec/2010 and before the first test month of any target,ok,training 01/1981–12/2010; test 01/2011–12/2025
+NNEB: quartile classes balanced in the reference (regional series),ok,largest deviation from 25% in a month and class: 1.7 p.p.; imbalanced months: none
+NNEB: quantiles defined in every month,ok,monthly rainfall in every month
+INEB: calendar (reference 1981–2010) equal to the one fixed in the cover,ok,"computed: nov, dec, jan, feb, mar, apr; fixed: nov, dec, jan, feb, mar, apr"
+INEB: calendar of the 1991–2020 normal equal,ok,"nov, dec, jan, feb, mar, apr"
+INEB: assigned pixels,ok,"21179 0.05° pixels; suspected of a break (flagged, kept): 1.7% of the area"
+INEB: coverage of the polygon area,ok,1.0000
+INEB: training and test years,ok,training 29 years; test 14 years
+INEB: whole training in Jan/1981–Dec/2010 and before the first test month of any target,ok,training 11/1981–10/2010; test 11/2011–10/2025
+INEB: quartile classes balanced in the reference (regional series),ok,largest deviation from 25% in a month and class: 1.7 p.p.; imbalanced months: none
+INEB: quantiles defined in every month,ok,monthly rainfall in every month
+ENEB: calendar (reference 1981–2010) equal to the one fixed in the cover,ok,"computed: mar, apr, may, jun, jul; fixed: mar, apr, may, jun, jul"
+ENEB: calendar of the 1991–2020 normal equal,ok,"mar, apr, may, jun, jul"
+ENEB: assigned pixels,ok,"8717 0.05° pixels; suspected of a break (flagged, kept): 10.0% of the area"
+ENEB: coverage of the polygon area,ok,0.9996
+ENEB: training and test years,ok,training 29 years; test 14 years
+ENEB: whole training in Jan/1981–Dec/2010 and before the first test month of any target,ok,training 03/1981–02/2010; test 03/2011–02/2025
+ENEB: quartile classes balanced in the reference (regional series),ok,largest deviation from 25% in a month and class: 1.7 p.p.; imbalanced months: none
+ENEB: quantiles defined in every month,ok,monthly rainfall in every month

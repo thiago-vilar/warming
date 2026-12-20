@@ -1,0 +1,217 @@
+﻿method,target,case,index,variant,lag (months),class,observed months,forecast months,hits,precision (%),recall (%),F1 (%),Brier,BSS over N (%),BSS over the control (%),ROC,forecast Q1,forecast Q2,forecast Q3,forecast Q4
+Neural network,NNEB,hydrological year,NINO3.4,L* (assigned),4,Q1 very dry,46,47,16,34.0426,34.7826,34.4086,0.184199,3.42963,3.39649,0.614049,16,16,0,14
+Neural network,NNEB,hydrological year,NINO3.4,L* (assigned),4,Q2 dry,58,47,18,38.2979,31.0345,34.2857,0.221344,0.0619802,0.112863,0.518655,16,18,0,24
+Neural network,NNEB,hydrological year,NINO3.4,L* (assigned),4,Q3 wet,37,0,0,,0,,0.163975,0.0604392,0.093697,0.535721,9,5,0,23
+Neural network,NNEB,hydrological year,NINO3.4,L* (assigned),4,Q4 very wet,39,86,25,29.0698,64.1026,40,0.166578,3.27732,3.19513,0.617294,6,8,0,25
+Neural network,NNEB,hydrological year,NINO3.4,L1 (previous month),1,Q1 very dry,46,48,15,31.25,32.6087,31.9149,0.183388,3.85507,3.82208,0.60683,15,15,0,16
+Neural network,NNEB,hydrological year,NINO3.4,L1 (previous month),1,Q2 dry,58,46,19,41.3043,32.7586,36.5385,0.220599,0.398427,0.449138,0.533211,14,19,0,25
+Neural network,NNEB,hydrological year,NINO3.4,L1 (previous month),1,Q3 wet,37,0,0,,0,,0.164666,-0.361065,-0.327667,0.492251,11,8,0,18
+Neural network,NNEB,hydrological year,NINO3.4,L1 (previous month),1,Q4 very wet,39,86,27,31.3953,69.2308,43.2,0.163801,4.88946,4.80863,0.651391,8,4,0,27
+Neural network,NNEB,hydrological year,TSA,L* (assigned),1,Q1 very dry,46,16,9,56.25,19.5652,29.0323,0.188755,1.04116,1.00053,0.594338,9,6,0,31
+Neural network,NNEB,hydrological year,TSA,L* (assigned),1,Q2 dry,58,26,8,30.7692,13.7931,19.0476,0.221558,-0.0345205,0.0315397,0.520068,5,8,0,45
+Neural network,NNEB,hydrological year,TSA,L* (assigned),1,Q3 wet,37,0,0,,0,,0.164963,-0.54153,-0.496088,0.488471,2,8,0,27
+Neural network,NNEB,hydrological year,TSA,L* (assigned),1,Q4 very wet,39,138,35,25.3623,89.7436,39.548,0.171487,0.426738,0.322209,0.63557,0,4,0,35
+Neural network,NNEB,hydrological year,TSA,L1 (previous month),1,Q1 very dry,46,16,9,56.25,19.5652,29.0323,0.188865,0.98344,0.942791,0.594338,9,6,0,31
+Neural network,NNEB,hydrological year,TSA,L1 (previous month),1,Q2 dry,58,27,9,33.3333,15.5172,21.1765,0.221444,0.0170388,0.083065,0.52035,5,9,0,44
+Neural network,NNEB,hydrological year,TSA,L1 (previous month),1,Q3 wet,37,0,0,,0,,0.164936,-0.525579,-0.480144,0.486959,2,8,0,27
+Neural network,NNEB,hydrological year,TSA,L1 (previous month),1,Q4 very wet,39,137,35,25.5474,89.7436,39.7727,0.171555,0.38747,0.2829,0.63557,0,4,0,35
+Neural network,NNEB,hydrological year,AMM,L* (assigned),1,Q1 very dry,46,2,0,0,0,0,0.188364,1.24596,1.21722,0.561324,0,34,0,12
+Neural network,NNEB,hydrological year,AMM,L* (assigned),1,Q2 dry,58,118,35,29.661,60.3448,39.7727,0.223602,-0.957505,-0.890455,0.430681,0,35,0,23
+Neural network,NNEB,hydrological year,AMM,L* (assigned),1,Q3 wet,37,0,0,,0,,0.16408,-0.00354753,0.0790162,0.516538,0,23,0,14
+Neural network,NNEB,hydrological year,AMM,L* (assigned),1,Q4 very wet,39,60,11,18.3333,28.2051,22.2222,0.17529,-1.78134,-1.91533,0.460356,2,26,0,11
+Neural network,NNEB,hydrological year,AMM,L1 (previous month),1,Q1 very dry,46,2,0,0,0,0,0.188303,1.27817,1.24945,0.561324,0,34,0,12
+Neural network,NNEB,hydrological year,AMM,L1 (previous month),1,Q2 dry,58,118,35,29.661,60.3448,39.7727,0.223674,-0.99004,-0.92297,0.430681,0,35,0,23
+Neural network,NNEB,hydrological year,AMM,L1 (previous month),1,Q3 wet,37,0,0,,0,,0.164069,0.00302088,0.0855792,0.51049,0,23,0,14
+Neural network,NNEB,hydrological year,AMM,L1 (previous month),1,Q4 very wet,39,60,11,18.3333,28.2051,22.2222,0.17538,-1.83348,-1.96754,0.460356,2,26,0,11
+Neural network,NNEB,rainy season,NINO3.4,L* (assigned),1,Q1 very dry,17,25,5,20,29.4118,23.8095,0.179751,-2.51946,-2.51029,0.531947,5,2,0,10
+Neural network,NNEB,rainy season,NINO3.4,L* (assigned),1,Q2 dry,20,8,2,25,10,14.2857,0.195545,0.00529792,0.00588927,0.504091,6,2,0,12
+Neural network,NNEB,rainy season,NINO3.4,L* (assigned),1,Q3 wet,23,0,0,,0,,0.223744,-2.63473,-2.71694,0.44398,9,3,0,11
+Neural network,NNEB,rainy season,NINO3.4,L* (assigned),1,Q4 very wet,15,42,9,21.4286,60,31.5789,0.163865,0.352566,0.255413,0.572222,5,1,0,9
+Neural network,NNEB,rainy season,NINO3.4,L1 (previous month),1,Q1 very dry,17,25,5,20,29.4118,23.8095,0.179692,-2.48571,-2.47654,0.531947,5,2,0,10
+Neural network,NNEB,rainy season,NINO3.4,L1 (previous month),1,Q2 dry,20,8,2,25,10,14.2857,0.195595,-0.0199466,-0.0193551,0.504091,6,2,0,12
+Neural network,NNEB,rainy season,NINO3.4,L1 (previous month),1,Q3 wet,23,0,0,,0,,0.223963,-2.73527,-2.81757,0.44398,9,3,0,11
+Neural network,NNEB,rainy season,NINO3.4,L1 (previous month),1,Q4 very wet,15,42,9,21.4286,60,31.5789,0.163856,0.35766,0.260511,0.572222,5,1,0,9
+Neural network,NNEB,rainy season,TSA,L* (assigned),2,Q1 very dry,17,7,4,57.1429,23.5294,33.3333,0.166531,5.02052,5.0374,0.627789,4,3,0,10
+Neural network,NNEB,rainy season,TSA,L* (assigned),2,Q2 dry,20,16,7,43.75,35,38.8889,0.195941,-0.196985,-0.195885,0.555455,0,7,0,13
+Neural network,NNEB,rainy season,TSA,L* (assigned),2,Q3 wet,23,0,0,,0,,0.217159,0.385774,0.304161,0.507525,3,4,0,16
+Neural network,NNEB,rainy season,TSA,L* (assigned),2,Q4 very wet,15,52,13,25,86.6667,38.806,0.161665,1.69043,1.54937,0.695556,0,2,0,13
+Neural network,NNEB,rainy season,TSA,L1 (previous month),1,Q1 very dry,17,8,5,62.5,29.4118,40,0.16315,6.94864,6.96518,0.694726,5,3,0,9
+Neural network,NNEB,rainy season,TSA,L1 (previous month),1,Q2 dry,20,14,4,28.5714,20,23.5294,0.194493,0.543463,0.544554,0.543636,2,4,0,14
+Neural network,NNEB,rainy season,TSA,L1 (previous month),1,Q3 wet,23,0,0,,0,,0.218591,-0.271144,-0.353295,0.513796,1,6,0,16
+Neural network,NNEB,rainy season,TSA,L1 (previous month),1,Q4 very wet,15,53,14,26.4151,93.3333,41.1765,0.160673,2.2937,2.1535,0.723889,0,1,0,14
+Neural network,NNEB,rainy season,AMM,L* (assigned),1,Q1 very dry,17,0,0,,0,,0.176424,-0.622333,-0.612495,0.501521,0,11,0,6
+Neural network,NNEB,rainy season,AMM,L* (assigned),1,Q2 dry,20,47,12,25.5319,60,35.8209,0.197957,-1.2279,-1.22674,0.478182,0,12,0,8
+Neural network,NNEB,rainy season,AMM,L* (assigned),1,Q3 wet,23,0,0,,0,,0.217707,0.134468,0.0353911,0.499164,0,13,0,10
+Neural network,NNEB,rainy season,AMM,L* (assigned),1,Q4 very wet,15,28,4,14.2857,26.6667,18.6047,0.172764,-5.05949,-5.15876,0.406111,0,11,0,4
+Neural network,NNEB,rainy season,AMM,L1 (previous month),1,Q1 very dry,17,0,0,,0,,0.176733,-0.79822,-0.788364,0.501521,0,11,0,6
+Neural network,NNEB,rainy season,AMM,L1 (previous month),1,Q2 dry,20,47,12,25.5319,60,35.8209,0.197832,-1.16405,-1.16289,0.478182,0,12,0,8
+Neural network,NNEB,rainy season,AMM,L1 (previous month),1,Q3 wet,23,0,0,,0,,0.217719,0.128912,0.0298293,0.502508,0,13,0,10
+Neural network,NNEB,rainy season,AMM,L1 (previous month),1,Q4 very wet,15,28,4,14.2857,26.6667,18.6047,0.173034,-5.22363,-5.32306,0.406111,0,11,0,4
+Neural network,NNEB,dry season,NINO3.4,L* (assigned),4,Q1 very dry,29,27,12,44.4444,41.3793,42.8571,0.185921,7.84385,7.79554,0.70667,12,12,0,5
+Neural network,NNEB,dry season,NINO3.4,L* (assigned),4,Q2 dry,38,37,15,40.5405,39.4737,40,0.239025,0.406379,0.522098,0.523959,10,15,0,13
+Neural network,NNEB,dry season,NINO3.4,L* (assigned),4,Q3 wet,14,0,0,,0,,0.124494,0.845449,1.12248,0.647174,3,3,0,8
+Neural network,NNEB,dry season,NINO3.4,L* (assigned),4,Q4 very wet,24,41,15,36.5854,62.5,46.1538,0.163856,7.83087,7.77121,0.69856,2,7,0,15
+Neural network,NNEB,dry season,NINO3.4,L1 (previous month),1,Q1 very dry,29,22,10,45.4545,34.4828,39.2157,0.189333,6.15274,6.10355,0.676497,10,13,0,6
+Neural network,NNEB,dry season,NINO3.4,L1 (previous month),1,Q2 dry,38,40,19,47.5,50,48.7179,0.238008,0.829924,0.945151,0.553417,7,19,0,12
+Neural network,NNEB,dry season,NINO3.4,L1 (previous month),1,Q3 wet,14,0,0,,0,,0.126209,-0.5208,-0.239951,0.455259,2,5,0,7
+Neural network,NNEB,dry season,NINO3.4,L1 (previous month),1,Q4 very wet,24,43,18,41.8605,75,53.7313,0.16097,9.4546,9.39599,0.734568,3,3,0,18
+Neural network,NNEB,dry season,TSA,L* (assigned),1,Q1 very dry,29,7,3,42.8571,10.3448,16.6667,0.206756,-2.48323,-2.53862,0.510436,3,4,0,22
+Neural network,NNEB,dry season,TSA,L* (assigned),1,Q2 dry,38,13,4,30.7692,10.5263,15.6863,0.239977,0.00972857,0.124742,0.504124,3,4,0,31
+Neural network,NNEB,dry season,TSA,L* (assigned),1,Q3 wet,14,0,0,,0,,0.12999,-3.53185,-3.24352,0.417582,1,2,0,11
+Neural network,NNEB,dry season,TSA,L* (assigned),1,Q4 very wet,24,85,21,24.7059,87.5,38.5321,0.178654,-0.493041,-0.560095,0.566101,0,3,0,21
+Neural network,NNEB,dry season,TSA,L1 (previous month),1,Q1 very dry,29,7,3,42.8571,10.3448,16.6667,0.206889,-2.54943,-2.60486,0.510436,3,4,0,22
+Neural network,NNEB,dry season,TSA,L1 (previous month),1,Q2 dry,38,13,4,30.7692,10.5263,15.6863,0.240069,-0.0288462,0.0862118,0.50491,3,4,0,31
+Neural network,NNEB,dry season,TSA,L1 (previous month),1,Q3 wet,14,0,0,,0,,0.129797,-3.37798,-3.09008,0.417582,1,2,0,11
+Neural network,NNEB,dry season,TSA,L1 (previous month),1,Q4 very wet,24,85,21,24.7059,87.5,38.5321,0.178839,-0.597158,-0.664281,0.566101,0,3,0,21
+Neural network,NNEB,dry season,AMM,L* (assigned),4,Q1 very dry,29,0,0,,0,,0.200987,0.376256,0.333272,0.550363,0,17,0,12
+Neural network,NNEB,dry season,AMM,L* (assigned),4,Q2 dry,38,61,23,37.7049,60.5263,46.4646,0.240606,-0.252565,-0.180384,0.498036,0,23,0,15
+Neural network,NNEB,dry season,AMM,L* (assigned),4,Q3 wet,14,0,0,,0,,0.125119,0.347364,0.513074,0.590659,0,10,0,4
+Neural network,NNEB,dry season,AMM,L* (assigned),4,Q4 very wet,24,44,13,29.5455,54.1667,38.2353,0.172968,2.70574,2.65792,0.61394,0,11,0,13
+Neural network,NNEB,dry season,AMM,L1 (previous month),1,Q1 very dry,29,11,3,27.2727,10.3448,15,0.1975,2.10475,2.06251,0.595281,3,21,0,5
+Neural network,NNEB,dry season,AMM,L1 (previous month),1,Q2 dry,38,60,15,25,39.4737,30.6122,0.241201,-0.500288,-0.427928,0.393362,5,15,0,18
+Neural network,NNEB,dry season,AMM,L1 (previous month),1,Q3 wet,14,0,0,,0,,0.125426,0.102792,0.26891,0.440345,2,8,0,4
+Neural network,NNEB,dry season,AMM,L1 (previous month),1,Q4 very wet,24,34,7,20.5882,29.1667,24.1379,0.177683,0.0535926,0.00446605,0.507459,1,16,0,7
+Neural network,INEB,hydrological year,NINO3.4,L* (assigned),7,Q1 very dry,57,47,16,34.0426,28.0702,30.7692,0.235199,0.0839883,-0.246228,0.490833,16,14,0,27
+Neural network,INEB,hydrological year,NINO3.4,L* (assigned),7,Q2 dry,34,40,3,7.5,8.82353,8.10811,0.165822,-0.16075,-0.426605,0.38795,7,3,0,24
+Neural network,INEB,hydrological year,NINO3.4,L* (assigned),7,Q3 wet,42,0,0,,0,,0.187451,0.173953,0.158324,0.565382,13,11,0,18
+Neural network,INEB,hydrological year,NINO3.4,L* (assigned),7,Q4 very wet,35,81,12,14.8148,34.2857,20.6897,0.173334,-2.9708,-3.05051,0.434801,11,12,0,12
+Neural network,INEB,hydrological year,NINO3.4,L1 (previous month),1,Q1 very dry,57,15,10,66.6667,17.5439,27.7778,0.231694,1.573,1.2477,0.540541,10,22,0,25
+Neural network,INEB,hydrological year,NINO3.4,L1 (previous month),1,Q2 dry,34,74,16,21.6216,47.0588,29.6296,0.166703,-0.693367,-0.960636,0.429982,1,16,0,17
+Neural network,INEB,hydrological year,NINO3.4,L1 (previous month),1,Q3 wet,42,0,0,,0,,0.187579,0.106033,0.0903931,0.553193,1,20,0,21
+Neural network,INEB,hydrological year,NINO3.4,L1 (previous month),1,Q4 very wet,35,79,16,20.2532,45.7143,28.0702,0.170148,-1.0778,-1.15604,0.482385,3,16,0,16
+Neural network,INEB,hydrological year,TSA,L* (assigned),12,Q1 very dry,57,0,0,,0,,0.235196,0.0855105,-0.24694,0.385728,0,7,0,50
+Neural network,INEB,hydrological year,TSA,L* (assigned),12,Q2 dry,34,33,7,21.2121,20.5882,20.8955,0.164633,0.557298,0.288901,0.48288,0,7,0,27
+Neural network,INEB,hydrological year,TSA,L* (assigned),12,Q3 wet,42,0,0,,0,,0.187614,0.0870316,0.076828,0.552816,0,8,0,34
+Neural network,INEB,hydrological year,TSA,L* (assigned),12,Q4 very wet,35,135,24,17.7778,68.5714,28.2353,0.175026,-3.97563,-4.03085,0.396778,0,11,0,24
+Neural network,INEB,hydrological year,TSA,L1 (previous month),1,Q1 very dry,57,0,0,,0,,0.235123,0.116179,-0.216169,0.471471,0,41,0,16
+Neural network,INEB,hydrological year,TSA,L1 (previous month),1,Q2 dry,34,122,25,20.4918,73.5294,32.0513,0.168235,-1.61873,-1.893,0.41385,0,25,0,9
+Neural network,INEB,hydrological year,TSA,L1 (previous month),1,Q3 wet,42,0,0,,0,,0.187681,0.0515223,0.0413152,0.536187,0,29,0,13
+Neural network,INEB,hydrological year,TSA,L1 (previous month),1,Q4 very wet,35,46,8,17.3913,22.8571,19.7531,0.1684,-0.0395172,-0.092647,0.413319,0,27,0,8
+Neural network,INEB,hydrological year,AMM,L* (assigned),1,Q1 very dry,57,81,32,39.5062,56.1404,46.3768,0.2306,2.03792,1.72186,0.543227,32,2,0,23
+Neural network,INEB,hydrological year,AMM,L* (assigned),1,Q2 dry,34,14,1,7.14286,2.94118,4.16667,0.162948,1.57499,1.32745,0.57309,14,1,0,19
+Neural network,INEB,hydrological year,AMM,L* (assigned),1,Q3 wet,42,0,0,,0,,0.188615,-0.446068,-0.455299,0.454932,16,6,0,20
+Neural network,INEB,hydrological year,AMM,L* (assigned),1,Q4 very wet,35,73,11,15.0685,31.4286,20.3704,0.169743,-0.837372,-0.896027,0.435983,19,5,0,11
+Neural network,INEB,hydrological year,AMM,L1 (previous month),1,Q1 very dry,57,82,32,39.0244,56.1404,46.0432,0.230515,2.07367,1.75773,0.543227,32,3,0,22
+Neural network,INEB,hydrological year,AMM,L1 (previous month),1,Q2 dry,34,15,2,13.3333,5.88235,8.16327,0.162923,1.58986,1.34236,0.57309,14,2,0,18
+Neural network,INEB,hydrological year,AMM,L1 (previous month),1,Q3 wet,42,0,0,,0,,0.188618,-0.447191,-0.456422,0.454932,16,6,0,20
+Neural network,INEB,hydrological year,AMM,L1 (previous month),1,Q4 very wet,35,71,11,15.493,31.4286,20.7547,0.169871,-0.913298,-0.971998,0.435983,20,4,0,11
+Neural network,INEB,rainy season,NINO3.4,L* (assigned),1,Q1 very dry,29,18,8,44.4444,27.5862,34.0426,0.235812,1.15675,0.871814,0.529467,8,4,0,17
+Neural network,INEB,rainy season,NINO3.4,L* (assigned),1,Q2 dry,12,18,2,11.1111,16.6667,13.3333,0.138148,-0.268662,-0.945089,0.41088,2,2,0,8
+Neural network,INEB,rainy season,NINO3.4,L* (assigned),1,Q3 wet,22,0,0,,0,,0.193657,0.242043,0.264318,0.619135,4,5,0,13
+Neural network,INEB,rainy season,NINO3.4,L* (assigned),1,Q4 very wet,21,48,10,20.8333,47.619,28.9855,0.191405,-1.9318,-1.90486,0.507937,4,7,0,10
+Neural network,INEB,rainy season,NINO3.4,L1 (previous month),1,Q1 very dry,29,15,8,53.3333,27.5862,36.3636,0.235768,1.1752,0.890323,0.529467,8,4,0,17
+Neural network,INEB,rainy season,NINO3.4,L1 (previous month),1,Q2 dry,12,21,2,9.52381,16.6667,12.1212,0.138141,-0.263608,-0.940001,0.41088,2,2,0,8
+Neural network,INEB,rainy season,NINO3.4,L1 (previous month),1,Q3 wet,22,0,0,,0,,0.193682,0.229344,0.251621,0.618402,2,7,0,13
+Neural network,INEB,rainy season,NINO3.4,L1 (previous month),1,Q4 very wet,21,48,10,20.8333,47.619,28.9855,0.191197,-1.82103,-1.79412,0.507937,3,8,0,10
+Neural network,INEB,rainy season,TSA,L* (assigned),4,Q1 very dry,29,4,1,25,3.44828,6.06061,0.242139,-1.49545,-1.81514,0.504075,1,7,0,21
+Neural network,INEB,rainy season,TSA,L* (assigned),4,Q2 dry,12,18,2,11.1111,16.6667,13.3333,0.135417,1.71365,1.10779,0.587384,1,2,0,9
+Neural network,INEB,rainy season,TSA,L* (assigned),4,Q3 wet,22,0,0,,0,,0.194217,-0.0462142,-0.000735031,0.530059,2,4,0,16
+Neural network,INEB,rainy season,TSA,L* (assigned),4,Q4 very wet,21,62,16,25.8065,76.1905,38.5542,0.18454,1.72436,1.75291,0.576342,0,5,0,16
+Neural network,INEB,rainy season,TSA,L1 (previous month),1,Q1 very dry,29,0,0,,0,,0.244396,-2.44143,-2.76411,0.468025,0,19,0,10
+Neural network,INEB,rainy season,TSA,L1 (previous month),1,Q2 dry,12,54,7,12.963,58.3333,21.2121,0.154486,-12.1269,-12.818,0.366319,0,7,0,5
+Neural network,INEB,rainy season,TSA,L1 (previous month),1,Q3 wet,22,0,0,,0,,0.195785,-0.853914,-0.808068,0.392962,0,12,0,10
+Neural network,INEB,rainy season,TSA,L1 (previous month),1,Q4 very wet,21,30,5,16.6667,23.8095,19.6078,0.195846,-4.29679,-4.26649,0.340892,0,16,0,5
+Neural network,INEB,rainy season,AMM,L* (assigned),4,Q1 very dry,29,0,0,,0,,0.244062,-2.30164,-2.65828,0.380564,0,4,0,25
+Neural network,INEB,rainy season,AMM,L* (assigned),4,Q2 dry,12,20,3,15,25,18.75,0.13209,4.12795,3.53781,0.527199,0,3,0,9
+Neural network,INEB,rainy season,AMM,L* (assigned),4,Q3 wet,22,0,0,,0,,0.195172,-0.538298,-0.474843,0.459311,0,5,0,17
+Neural network,INEB,rainy season,AMM,L* (assigned),4,Q4 very wet,21,64,13,20.3125,61.9048,30.5882,0.191361,-1.90834,-1.8749,0.415722,0,8,0,13
+Neural network,INEB,rainy season,AMM,L1 (previous month),1,Q1 very dry,29,0,0,,0,,0.236883,0.707793,0.361645,0.497806,0,7,0,22
+Neural network,INEB,rainy season,AMM,L1 (previous month),1,Q2 dry,12,20,2,10,16.6667,12.5,0.135473,1.67281,1.06756,0.450231,0,2,0,10
+Neural network,INEB,rainy season,AMM,L1 (previous month),1,Q3 wet,22,0,0,,0,,0.195238,-0.57226,-0.508783,0.42522,0,5,0,17
+Neural network,INEB,rainy season,AMM,L1 (previous month),1,Q4 very wet,21,64,15,23.4375,71.4286,35.2941,0.187733,0.0235869,0.0563844,0.547241,0,6,0,15
+Neural network,INEB,dry season,NINO3.4,L* (assigned),10,Q1 very dry,28,22,7,31.8182,25,28,0.239599,-3.17655,-3.50866,0.438457,7,5,0,16
+Neural network,INEB,dry season,NINO3.4,L* (assigned),10,Q2 dry,22,22,6,27.2727,27.2727,27.2727,0.193748,-0.214736,-0.226412,0.449047,5,6,0,11
+Neural network,INEB,dry season,NINO3.4,L* (assigned),10,Q3 wet,20,0,0,,0,,0.181044,0.211769,0.199593,0.547656,6,5,0,9
+Neural network,INEB,dry season,NINO3.4,L* (assigned),10,Q4 very wet,14,40,4,10,28.5714,14.8148,0.158298,-6.31959,-6.80654,0.4,4,6,0,4
+Neural network,INEB,dry season,NINO3.4,L1 (previous month),1,Q1 very dry,28,0,0,,0,,0.229505,1.17019,0.852069,0.57111,0,20,0,8
+Neural network,INEB,dry season,NINO3.4,L1 (previous month),1,Q2 dry,22,53,12,22.6415,54.5455,32,0.195616,-1.18051,-1.1923,0.391862,0,12,0,10
+Neural network,INEB,dry season,NINO3.4,L1 (previous month),1,Q3 wet,20,0,0,,0,,0.181652,-0.123028,-0.135245,0.496875,0,12,0,8
+Neural network,INEB,dry season,NINO3.4,L1 (previous month),1,Q4 very wet,14,31,5,16.129,35.7143,22.2222,0.148383,0.339687,-0.11677,0.459184,0,9,0,5
+Neural network,INEB,dry season,TSA,L* (assigned),12,Q1 very dry,28,0,0,,0,,0.22752,2.02477,1.73834,0.621492,0,0,0,28
+Neural network,INEB,dry season,TSA,L* (assigned),12,Q2 dry,22,13,4,30.7692,18.1818,22.8571,0.198067,-2.44866,-2.45999,0.424853,0,4,0,18
+Neural network,INEB,dry season,TSA,L* (assigned),12,Q3 wet,20,0,0,,0,,0.181501,-0.0399815,-0.0523657,0.516016,0,3,0,17
+Neural network,INEB,dry season,TSA,L* (assigned),12,Q4 very wet,14,71,8,11.2676,57.1429,18.8235,0.16507,-10.8681,-11.4719,0.221939,0,6,0,8
+Neural network,INEB,dry season,TSA,L1 (previous month),1,Q1 very dry,28,1,1,100,3.57143,6.89655,0.228376,1.65643,1.36893,0.524554,1,5,0,22
+Neural network,INEB,dry season,TSA,L1 (previous month),1,Q2 dry,22,12,4,33.3333,18.1818,23.5294,0.193031,0.156137,0.145097,0.571114,0,4,0,18
+Neural network,INEB,dry season,TSA,L1 (previous month),1,Q3 wet,20,1,1,100,5,9.52381,0.182716,-0.709539,-0.722007,0.423047,0,2,1,17
+Neural network,INEB,dry season,TSA,L1 (previous month),1,Q4 very wet,14,70,13,18.5714,92.8571,30.9524,0.150636,-1.17312,-1.72405,0.459184,0,1,0,13
+Neural network,INEB,dry season,AMM,L* (assigned),2,Q1 very dry,28,15,7,46.6667,25,32.5581,0.227592,1.99391,1.71959,0.590242,7,10,0,11
+Neural network,INEB,dry season,AMM,L* (assigned),2,Q2 dry,22,31,8,25.8065,36.3636,30.1887,0.196191,-1.47787,-1.48896,0.359971,1,8,0,13
+Neural network,INEB,dry season,AMM,L* (assigned),2,Q3 wet,20,0,0,,0,,0.181693,-0.14549,-0.156878,0.4875,4,6,0,10
+Neural network,INEB,dry season,AMM,L* (assigned),2,Q4 very wet,14,38,4,10.5263,28.5714,15.3846,0.156302,-4.97888,-5.41284,0.433163,3,7,0,4
+Neural network,INEB,dry season,AMM,L1 (previous month),1,Q1 very dry,28,36,14,38.8889,50,43.75,0.224788,3.20141,2.93047,0.58801,14,4,0,10
+Neural network,INEB,dry season,AMM,L1 (previous month),1,Q2 dry,22,16,4,25,18.1818,21.0526,0.19037,1.53296,1.52221,0.60154,6,4,0,12
+Neural network,INEB,dry season,AMM,L1 (previous month),1,Q3 wet,20,0,0,,0,,0.181341,0.0483283,0.0369621,0.484766,7,7,0,6
+Neural network,INEB,dry season,AMM,L1 (previous month),1,Q4 very wet,14,32,4,12.5,28.5714,17.3913,0.151133,-1.50739,-1.92699,0.479592,9,1,0,4
+Neural network,ENEB,hydrological year,NINO3.4,L* (assigned),6,Q1 very dry,47,0,0,,0,,0.204266,-0.30223,-0.456324,0.505627,0,26,0,21
+Neural network,ENEB,hydrological year,NINO3.4,L* (assigned),6,Q2 dry,45,89,22,24.7191,48.8889,32.8358,0.197335,-0.624315,-0.622531,0.511743,0,22,0,23
+Neural network,ENEB,hydrological year,NINO3.4,L* (assigned),6,Q3 wet,43,0,0,,0,,0.191987,-0.541759,-0.618183,0.431442,0,28,0,15
+Neural network,ENEB,hydrological year,NINO3.4,L* (assigned),6,Q4 very wet,33,79,20,25.3165,60.6061,35.7143,0.157755,3.08576,2.60709,0.604489,0,13,0,20
+Neural network,ENEB,hydrological year,NINO3.4,L1 (previous month),1,Q1 very dry,47,17,6,35.2941,12.766,18.75,0.201031,1.28622,1.13456,0.569984,6,24,0,17
+Neural network,ENEB,hydrological year,NINO3.4,L1 (previous month),1,Q2 dry,45,74,16,21.6216,35.5556,26.8908,0.196101,0.0051307,0.00690329,0.513369,6,16,0,23
+Neural network,ENEB,hydrological year,NINO3.4,L1 (previous month),1,Q3 wet,43,0,0,,0,,0.190986,-0.0178018,-0.0938279,0.48186,2,25,0,16
+Neural network,ENEB,hydrological year,NINO3.4,L1 (previous month),1,Q4 very wet,33,77,21,27.2727,63.6364,38.1818,0.157408,3.29879,2.82117,0.627834,3,9,0,21
+Neural network,ENEB,hydrological year,TSA,L* (assigned),8,Q1 very dry,47,11,2,18.1818,4.25532,6.89655,0.211723,-3.96394,-4.12584,0.493318,2,11,0,34
+Neural network,ENEB,hydrological year,TSA,L* (assigned),8,Q2 dry,45,32,7,21.875,15.5556,18.1818,0.195676,0.222088,0.223403,0.525926,4,7,0,34
+Neural network,ENEB,hydrological year,TSA,L* (assigned),8,Q3 wet,43,0,0,,0,,0.190749,0.106651,0.0271325,0.482419,4,9,0,30
+Neural network,ENEB,hydrological year,TSA,L* (assigned),8,Q4 very wet,33,125,27,21.6,81.8182,34.1772,0.170341,-4.64612,-5.19967,0.546689,1,5,0,27
+Neural network,ENEB,hydrological year,TSA,L1 (previous month),1,Q1 very dry,47,9,4,44.4444,8.51064,14.2857,0.203322,0.161518,0.00604645,0.560401,4,14,17,12
+Neural network,ENEB,hydrological year,TSA,L1 (previous month),1,Q2 dry,45,45,13,28.8889,28.8889,28.8889,0.195923,0.0956833,0.0969999,0.528636,2,13,16,14
+Neural network,ENEB,hydrological year,TSA,L1 (previous month),1,Q3 wet,43,68,17,25,39.5349,30.6306,0.19212,-0.611211,-0.6913,0.488372,3,10,17,13
+Neural network,ENEB,hydrological year,TSA,L1 (previous month),1,Q4 very wet,33,46,7,15.2174,21.2121,17.7215,0.161646,0.695481,0.170191,0.626712,0,8,18,7
+Neural network,ENEB,hydrological year,AMM,L* (assigned),2,Q1 very dry,47,0,0,,0,,0.201965,0.827573,0.686372,0.544575,0,34,0,13
+Neural network,ENEB,hydrological year,AMM,L* (assigned),2,Q2 dry,45,118,28,23.7288,62.2222,34.3558,0.198469,-1.20231,-1.20075,0.436947,0,28,0,17
+Neural network,ENEB,hydrological year,AMM,L* (assigned),2,Q3 wet,43,0,0,,0,,0.190365,0.307848,0.229047,0.551163,0,28,0,15
+Neural network,ENEB,hydrological year,AMM,L* (assigned),2,Q4 very wet,33,50,5,10,15.1515,12.0482,0.16532,-1.56192,-2.06277,0.416835,0,28,0,5
+Neural network,ENEB,hydrological year,AMM,L1 (previous month),1,Q1 very dry,47,0,0,,0,,0.202305,0.660754,0.519316,0.543872,0,34,0,13
+Neural network,ENEB,hydrological year,AMM,L1 (previous month),1,Q2 dry,45,118,25,21.1864,55.5556,30.6748,0.202047,-3.027,-3.02541,0.376513,0,25,0,20
+Neural network,ENEB,hydrological year,AMM,L1 (previous month),1,Q3 wet,43,0,0,,0,,0.192253,-0.681291,-0.760874,0.486791,0,32,0,11
+Neural network,ENEB,hydrological year,AMM,L1 (previous month),1,Q4 very wet,33,50,6,12,18.1818,14.4578,0.163824,-0.642974,-1.13929,0.418519,0,27,0,6
+Neural network,ENEB,rainy season,NINO3.4,L* (assigned),1,Q1 very dry,18,16,2,12.5,11.1111,11.7647,0.20039,-4.59468,-4.66618,0.419338,2,8,0,8
+Neural network,ENEB,rainy season,NINO3.4,L* (assigned),1,Q2 dry,23,28,9,32.1429,39.1304,35.2941,0.220844,1.60419,1.57764,0.586494,8,9,0,6
+Neural network,ENEB,rainy season,NINO3.4,L* (assigned),1,Q3 wet,15,0,0,,0,,0.171803,-1.82125,-1.57933,0.378182,4,8,0,3
+Neural network,ENEB,rainy season,NINO3.4,L* (assigned),1,Q4 very wet,14,26,9,34.6154,64.2857,45,0.15412,6.2782,5.43944,0.651148,2,3,0,9
+Neural network,ENEB,rainy season,NINO3.4,L1 (previous month),1,Q1 very dry,18,16,2,12.5,11.1111,11.7647,0.200934,-4.87857,-4.95027,0.419338,2,8,0,8
+Neural network,ENEB,rainy season,NINO3.4,L1 (previous month),1,Q2 dry,23,28,9,32.1429,39.1304,35.2941,0.220731,1.65455,1.62802,0.586494,8,9,0,6
+Neural network,ENEB,rainy season,NINO3.4,L1 (previous month),1,Q3 wet,15,0,0,,0,,0.171707,-1.7642,-1.52242,0.378182,4,8,0,3
+Neural network,ENEB,rainy season,NINO3.4,L1 (previous month),1,Q4 very wet,14,26,9,34.6154,64.2857,45,0.153994,6.35495,5.51687,0.651148,2,3,0,9
+Neural network,ENEB,rainy season,TSA,L* (assigned),8,Q1 very dry,18,4,1,25,5.55556,9.09091,0.195033,-1.79853,-1.85379,0.606838,1,4,0,13
+Neural network,ENEB,rainy season,TSA,L* (assigned),8,Q2 dry,23,13,5,38.4615,21.7391,27.7778,0.224829,-0.171547,-0.222674,0.558742,2,5,0,16
+Neural network,ENEB,rainy season,TSA,L* (assigned),8,Q3 wet,15,0,0,,0,,0.171252,-1.49432,-1.256,0.568485,1,2,0,12
+Neural network,ENEB,rainy season,TSA,L* (assigned),8,Q4 very wet,14,53,12,22.6415,85.7143,35.8209,0.164851,-0.247092,-1.12524,0.63648,0,2,0,12
+Neural network,ENEB,rainy season,TSA,L1 (previous month),1,Q1 very dry,18,5,4,80,22.2222,34.7826,0.185567,3.14226,3.08968,0.623397,4,6,0,8
+Neural network,ENEB,rainy season,TSA,L1 (previous month),1,Q2 dry,23,26,11,42.3077,47.8261,44.898,0.223967,0.212776,0.161846,0.476873,1,11,0,11
+Neural network,ENEB,rainy season,TSA,L1 (previous month),1,Q3 wet,15,0,0,,0,,0.16909,-0.213005,0.022308,0.548485,0,6,0,9
+Neural network,ENEB,rainy season,TSA,L1 (previous month),1,Q4 very wet,14,39,11,28.2051,78.5714,41.5094,0.161185,1.98231,1.1237,0.677934,0,3,0,11
+Neural network,ENEB,rainy season,AMM,L* (assigned),1,Q1 very dry,18,0,0,,0,,0.192998,-0.736498,-0.797169,0.51015,0,11,0,7
+Neural network,ENEB,rainy season,AMM,L* (assigned),1,Q2 dry,23,44,11,25,47.8261,32.8358,0.235983,-5.14109,-5.18062,0.379741,0,11,0,12
+Neural network,ENEB,rainy season,AMM,L* (assigned),1,Q3 wet,15,0,0,,0,,0.168103,0.371514,0.60793,0.533333,0,10,0,5
+Neural network,ENEB,rainy season,AMM,L* (assigned),1,Q4 very wet,14,26,2,7.69231,14.2857,10,0.177274,-7.80174,-8.75307,0.311224,0,12,0,2
+Neural network,ENEB,rainy season,AMM,L1 (previous month),1,Q1 very dry,18,0,0,,0,,0.192989,-0.73142,-0.792088,0.51015,0,11,0,7
+Neural network,ENEB,rainy season,AMM,L1 (previous month),1,Q2 dry,23,44,11,25,47.8261,32.8358,0.236499,-5.37091,-5.41052,0.379741,0,11,0,12
+Neural network,ENEB,rainy season,AMM,L1 (previous month),1,Q3 wet,15,0,0,,0,,0.168183,0.324149,0.560678,0.533333,0,10,0,5
+Neural network,ENEB,rainy season,AMM,L1 (previous month),1,Q4 very wet,14,26,2,7.69231,14.2857,10,0.177118,-7.70678,-8.65726,0.311224,0,12,0,2
+Neural network,ENEB,dry season,NINO3.4,L* (assigned),10,Q1 very dry,29,0,0,,0,,0.207615,2.19166,1.9637,0.587206,0,15,0,14
+Neural network,ENEB,dry season,NINO3.4,L* (assigned),10,Q2 dry,22,45,10,22.2222,45.4545,29.8507,0.179992,-2.34209,-2.41761,0.482057,0,10,0,12
+Neural network,ENEB,dry season,NINO3.4,L* (assigned),10,Q3 wet,28,0,0,,0,,0.206916,-0.0437487,-0.0247406,0.546429,0,13,0,15
+Neural network,ENEB,dry season,NINO3.4,L* (assigned),10,Q4 very wet,19,53,12,22.6415,63.1579,33.3333,0.15913,1.5205,1.33343,0.595603,0,7,0,12
+Neural network,ENEB,dry season,NINO3.4,L1 (previous month),1,Q1 very dry,29,0,0,,0,,0.207493,2.24955,2.02172,0.657421,0,19,0,10
+Neural network,ENEB,dry season,NINO3.4,L1 (previous month),1,Q2 dry,22,45,8,17.7778,36.3636,23.8806,0.176599,-0.412667,-0.486758,0.452751,0,8,0,14
+Neural network,ENEB,dry season,NINO3.4,L1 (previous month),1,Q3 wet,28,0,0,,0,,0.206271,0.268061,0.28701,0.534949,0,12,0,16
+Neural network,ENEB,dry season,NINO3.4,L1 (previous month),1,Q4 very wet,19,53,13,24.5283,68.4211,36.1111,0.15924,1.45238,1.26517,0.611592,0,6,0,13
+Neural network,ENEB,dry season,TSA,L* (assigned),7,Q1 very dry,29,5,2,40,6.89655,11.7647,0.223766,-5.41702,-5.65243,0.395052,2,4,0,23
+Neural network,ENEB,dry season,TSA,L* (assigned),7,Q2 dry,22,17,4,23.5294,18.1818,20.5128,0.174153,0.978249,0.897238,0.553529,1,4,0,17
+Neural network,ENEB,dry season,TSA,L* (assigned),7,Q3 wet,28,0,0,,0,,0.206942,-0.0564556,-0.0273623,0.581122,1,8,0,19
+Neural network,ENEB,dry season,TSA,L* (assigned),7,Q4 very wet,19,76,17,22.3684,89.4737,35.7895,0.178175,-10.2658,-10.4221,0.519654,1,1,0,17
+Neural network,ENEB,dry season,TSA,L1 (previous month),1,Q1 very dry,29,0,0,,0,,0.213999,-0.815624,-1.04076,0.51949,0,8,16,5
+Neural network,ENEB,dry season,TSA,L1 (previous month),1,Q2 dry,22,25,5,20,22.7273,21.2766,0.174961,0.51855,0.437163,0.505981,0,5,14,3
+Neural network,ENEB,dry season,TSA,L1 (previous month),1,Q3 wet,28,53,12,22.6415,42.8571,29.6296,0.211763,-2.38722,-2.35745,0.456378,0,9,12,7
+Neural network,ENEB,dry season,TSA,L1 (previous month),1,Q4 very wet,19,20,5,25,26.3158,25.641,0.162069,-0.298141,-0.440344,0.410393,0,3,11,5
+Neural network,ENEB,dry season,AMM,L* (assigned),7,Q1 very dry,29,0,0,,0,,0.213762,-0.704176,-0.96563,0.470015,0,16,0,13
+Neural network,ENEB,dry season,AMM,L* (assigned),7,Q2 dry,22,59,14,23.7288,63.6364,34.5679,0.174966,0.515695,0.406983,0.524821,0,14,0,8
+Neural network,ENEB,dry season,AMM,L* (assigned),7,Q3 wet,28,0,0,,0,,0.208122,-0.626869,-0.620536,0.416837,0,16,0,12
+Neural network,ENEB,dry season,AMM,L* (assigned),7,Q4 very wet,19,39,6,15.3846,31.5789,20.6897,0.172375,-6.67636,-6.87494,0.379081,0,13,0,6
+Neural network,ENEB,dry season,AMM,L1 (previous month),1,Q1 very dry,29,0,0,,0,,0.211628,0.301472,0.0426288,0.592454,0,25,0,4
+Neural network,ENEB,dry season,AMM,L1 (previous month),1,Q2 dry,22,85,19,22.3529,86.3636,35.514,0.176083,-0.119613,-0.22902,0.395036,0,19,0,3
+Neural network,ENEB,dry season,AMM,L1 (previous month),1,Q3 wet,28,0,0,,0,,0.207062,-0.114246,-0.107946,0.484439,0,24,0,4
+Neural network,ENEB,dry season,AMM,L1 (previous month),1,Q4 very wet,19,13,2,15.3846,10.5263,12.5,0.161268,0.197598,0.0118163,0.495336,0,17,0,2

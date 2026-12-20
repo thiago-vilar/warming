@@ -1,0 +1,29 @@
+{
+  "input": {
+    "input": "point",
+    "seasonal": false,
+    "filter": "raw"
+  },
+  "window": "fixed",
+  "models": {
+    "Ridge": {
+      "penalty_per_month": 0.5
+    },
+    "Random Forest": {
+      "depth": 1,
+      "leaf": 0.05,
+      "trees": 500
+    },
+    "Neural network": {
+      "hidden": 4,
+      "decay": 3.0,
+      "passes": 300,
+      "activation": "tanh",
+      "rate": 0.01
+    }
+  },
+  "nets": 10,
+  "cross_validation": {
+    "years_out": 3
+  }
+}

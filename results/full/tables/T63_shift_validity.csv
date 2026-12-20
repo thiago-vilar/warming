@@ -1,0 +1,28 @@
+﻿target,case,index,realizations,"p < 0,05",rejection rate (%),CI95 lower (%),CI95 upper (%),reading
+NNEB,year,NINO3.4,200,15,7.5,4.25828,12.0684,compatible with 5%
+NNEB,year,TSA,200,25,12.5,8.25523,17.8974,above 5%
+NNEB,year,AMM,200,14,7,3.87956,11.466,compatible with 5%
+NNEB,rainy,NINO3.4,200,13,6.5,3.50607,10.8587,compatible with 5%
+NNEB,rainy,TSA,200,6,3,1.10875,6.41506,compatible with 5%
+NNEB,rainy,AMM,200,11,5.5,2.77723,9.62776,compatible with 5%
+NNEB,dry,NINO3.4,200,13,6.5,3.50607,10.8587,compatible with 5%
+NNEB,dry,TSA,200,37,18.5,13.3729,24.5863,above 5%
+NNEB,dry,AMM,200,12,6,3.1384,10.2462,compatible with 5%
+INEB,year,NINO3.4,200,12,6,3.1384,10.2462,compatible with 5%
+INEB,year,TSA,200,33,16.5,11.6383,22.3843,above 5%
+INEB,year,AMM,200,12,6,3.1384,10.2462,compatible with 5%
+INEB,rainy,NINO3.4,200,11,5.5,2.77723,9.62776,compatible with 5%
+INEB,rainy,TSA,200,12,6,3.1384,10.2462,compatible with 5%
+INEB,rainy,AMM,200,12,6,3.1384,10.2462,compatible with 5%
+INEB,dry,NINO3.4,200,13,6.5,3.50607,10.8587,compatible with 5%
+INEB,dry,TSA,200,44,22,16.4636,28.3861,above 5%
+INEB,dry,AMM,200,19,9.5,5.81696,14.4377,above 5%
+ENEB,year,NINO3.4,200,14,7,3.87956,11.466,compatible with 5%
+ENEB,year,TSA,200,19,9.5,5.81696,14.4377,above 5%
+ENEB,year,AMM,200,12,6,3.1384,10.2462,compatible with 5%
+ENEB,rainy,NINO3.4,200,18,9,5.42143,13.8508,above 5%
+ENEB,rainy,TSA,200,21,10.5,6.61812,15.6019,above 5%
+ENEB,rainy,AMM,200,10,5,2.42342,9.00275,compatible with 5%
+ENEB,dry,NINO3.4,200,18,9,5.42143,13.8508,above 5%
+ENEB,dry,TSA,200,19,9.5,5.81696,14.4377,above 5%
+ENEB,dry,AMM,200,13,6.5,3.50607,10.8587,compatible with 5%

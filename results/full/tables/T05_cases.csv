@@ -1,0 +1,10 @@
+﻿target,case,months (hydrological-year order),lags (association),lags (forecast),training years,test years
+NNEB,hydrological year,"jan, feb, mar, apr, may, jun, jul, aug, sep, oct, nov, dec",L0 to L12,L1 to L12,1981–2010 (30),2011–2025 (15)
+NNEB,rainy season,"jan, feb, mar, apr, may",L0 to L12,L1 to L12,1981–2010 (30),2011–2025 (15)
+NNEB,dry season,"jun, jul, aug, sep, oct, nov, dec",L0 to L12,L1 to L12,1981–2010 (30),2011–2025 (15)
+INEB,hydrological year,"nov, dec, jan, feb, mar, apr, may, jun, jul, aug, sep, oct",L0 to L12,L1 to L12,1981–2009 (29),2011–2024 (14)
+INEB,rainy season,"nov, dec, jan, feb, mar, apr",L0 to L12,L1 to L12,1981–2009 (29),2011–2024 (14)
+INEB,dry season,"may, jun, jul, aug, sep, oct",L0 to L12,L1 to L12,1981–2009 (29),2011–2024 (14)
+ENEB,hydrological year,"mar, apr, may, jun, jul, aug, sep, oct, nov, dec, jan, feb",L0 to L12,L1 to L12,1981–2009 (29),2011–2024 (14)
+ENEB,rainy season,"mar, apr, may, jun, jul",L0 to L12,L1 to L12,1981–2009 (29),2011–2024 (14)
+ENEB,dry season,"aug, sep, oct, nov, dec, jan, feb",L0 to L12,L1 to L12,1981–2009 (29),2011–2024 (14)

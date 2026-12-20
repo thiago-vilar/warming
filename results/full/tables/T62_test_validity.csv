@@ -1,0 +1,4 @@
+﻿method,null shifts,sign flip with p < 0.05 under the null (%),median CI95 width of the RPSS (p.p.)
+Ridge,517,4.11921,6.67736
+Random Forest,517,7.96619,10.0663
+Neural network,517,5.6666,7.6029

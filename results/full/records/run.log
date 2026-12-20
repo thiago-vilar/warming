@@ -1,0 +1,122 @@
+2026-12-19T23:51:30+00:00 | start | mode full | signature f5cb6b1860e6
+2026-12-19T23:51:30+00:00 | Acquisition: started (46 work units).
+2026-12-19T23:51:55+00:00 | data: 540 months (1981-01 to 2025-12); grid of 0.05° with 347 x 329 cells and 74701 valid
+2026-12-19T23:51:56+00:00 | Acquisition: finished in 0 min.
+2026-12-19T23:51:56+00:00 | Section 1: started (1 work units).
+2026-12-19T23:52:04+00:00 | Section 1: homogeneity, reference, quantiles, classes and computed indices.
+2026-12-19T23:52:20+00:00 | Section 1: finished in 0 min.
+2026-12-19T23:52:20+00:00 | Section 2: started (9 work units).
+2026-12-19T23:52:25+00:00 | Section 2: 27 combinations; 11 detected (q < 0.05); lags stored in records/lags.json.
+2026-12-19T23:52:28+00:00 | Section 2: finished in 0 min.
+2026-12-19T23:52:28+00:00 | Section 3: started (9 work units).
+2026-12-19T23:53:07+00:00 | Section 3: 351 maps; 112 detected by the field test (q < 0.05).
+2026-12-19T23:54:02+00:00 | Section 3: finished in 2 min.
+2026-12-19T23:54:03+00:00 | Section 4: fixed configuration stored in records/configuration.json; last training month 12/2010, first test month 01/2011 (all targets).
+2026-12-19T23:54:03+00:00 | Section 4: started (3 work units).
+2026-12-19T23:57:00+00:00 | Section 4: cross-validation (leaving 3 years out) with 2376 forecasts of year, case, index and model.
+2026-12-19T23:57:09+00:00 | Section 4: finished in 3 min.
+2026-12-19T23:57:09+00:00 | Section 5: started (9 work units).
+2026-12-19T23:58:19+00:00 | Section 5: samples stored; N-index better than N with q < 0.05 in 0 of 27 comparisons (p-value from the null of 517 shifts).
+2026-12-19T23:58:24+00:00 | Section 5: finished in 1 min.
+2026-12-19T23:58:24+00:00 | Section 6: started (571 work units).
+2026-12-19T23:58:24+00:00 | Ridge: no combination with the model identical to the no-index control.
+2026-12-19T23:58:25+00:00 | Ridge: 54 units fitted in this run; configuration {'penalty_per_month': 0.5}.
+2026-12-19T23:59:57+00:00 | Section 6: finished in 2 min.
+2026-12-19T23:59:57+00:00 | Section 7: started (571 work units).
+2026-12-20T00:00:10+00:00 | Random Forest: no combination with the model identical to the no-index control.
+2026-12-20T00:00:11+00:00 | Random Forest: 54 units fitted in this run; configuration {'depth': 1, 'leaf': 0.05, 'trees': 500}.
+2026-12-20T00:51:09+00:00 | Section 7: finished in 51 min.
+2026-12-20T00:51:09+00:00 | Section 8: started (571 work units).
+2026-12-20T00:51:11+00:00 | Neural network: no combination with the model identical to the no-index control.
+2026-12-20T00:51:11+00:00 | Neural network: 54 units trained in this run; configuration {'hidden': 4, 'decay': 3.0, 'passes': 300, 'activation': 'tanh', 'rate': 0.01}.
+2026-12-20T00:57:34+00:00 | Section 8: finished in 6 min.
+2026-12-20T00:57:34+00:00 | Section 9: started (201 work units).
+2026-12-20T04:38:04+00:00 | Section 9: 81 comparisons between methods; hypothesis supported in 8 of 81 combinations of method, target, case and index.
+2026-12-20T04:38:10+00:00 | Section 9: finished in 3 h 41 min.
+2026-12-20T04:38:10+00:00 | Section 10: started (1107 work units).
+2026-12-20T04:38:12+00:00 | Section 10: Ridge, NNEB, year, NINO3.4: 22127 pixels in 0 min.
+2026-12-20T04:38:14+00:00 | Section 10: Ridge, NNEB, year, TSA: 22127 pixels in 0 min.
+2026-12-20T04:38:16+00:00 | Section 10: Ridge, NNEB, year, AMM: 22127 pixels in 0 min.
+2026-12-20T04:38:17+00:00 | Section 10: Ridge, NNEB, rainy, NINO3.4: 22127 pixels in 0 min.
+2026-12-20T04:38:18+00:00 | Section 10: Ridge, NNEB, rainy, TSA: 22127 pixels in 0 min.
+2026-12-20T04:38:19+00:00 | Section 10: Ridge, NNEB, rainy, AMM: 22127 pixels in 0 min.
+2026-12-20T04:38:20+00:00 | Section 10: Ridge, NNEB, dry, NINO3.4: 22127 pixels in 0 min.
+2026-12-20T04:38:21+00:00 | Section 10: Ridge, NNEB, dry, TSA: 22127 pixels in 0 min.
+2026-12-20T04:38:22+00:00 | Section 10: Ridge, NNEB, dry, AMM: 22127 pixels in 0 min.
+2026-12-20T04:38:23+00:00 | Section 10: Ridge, INEB, year, NINO3.4: 21179 pixels in 0 min.
+2026-12-20T04:38:25+00:00 | Section 10: Ridge, INEB, year, TSA: 21179 pixels in 0 min.
+2026-12-20T04:38:27+00:00 | Section 10: Ridge, INEB, year, AMM: 21179 pixels in 0 min.
+2026-12-20T04:38:28+00:00 | Section 10: Ridge, INEB, rainy, NINO3.4: 21179 pixels in 0 min.
+2026-12-20T04:38:28+00:00 | Section 10: Ridge, INEB, rainy, TSA: 21179 pixels in 0 min.
+2026-12-20T04:38:29+00:00 | Section 10: Ridge, INEB, rainy, AMM: 21179 pixels in 0 min.
+2026-12-20T04:38:30+00:00 | Section 10: Ridge, INEB, dry, NINO3.4: 21179 pixels in 0 min.
+2026-12-20T04:38:31+00:00 | Section 10: Ridge, INEB, dry, TSA: 21179 pixels in 0 min.
+2026-12-20T04:38:32+00:00 | Section 10: Ridge, INEB, dry, AMM: 21179 pixels in 0 min.
+2026-12-20T04:38:33+00:00 | Section 10: Ridge, ENEB, year, NINO3.4: 8717 pixels in 0 min.
+2026-12-20T04:38:33+00:00 | Section 10: Ridge, ENEB, year, TSA: 8717 pixels in 0 min.
+2026-12-20T04:38:34+00:00 | Section 10: Ridge, ENEB, year, AMM: 8717 pixels in 0 min.
+2026-12-20T04:38:34+00:00 | Section 10: Ridge, ENEB, rainy, NINO3.4: 8717 pixels in 0 min.
+2026-12-20T04:38:35+00:00 | Section 10: Ridge, ENEB, rainy, TSA: 8717 pixels in 0 min.
+2026-12-20T04:38:35+00:00 | Section 10: Ridge, ENEB, rainy, AMM: 8717 pixels in 0 min.
+2026-12-20T04:38:35+00:00 | Section 10: Ridge, ENEB, dry, NINO3.4: 8717 pixels in 0 min.
+2026-12-20T04:38:36+00:00 | Section 10: Ridge, ENEB, dry, TSA: 8717 pixels in 0 min.
+2026-12-20T04:38:36+00:00 | Section 10: Ridge, ENEB, dry, AMM: 8717 pixels in 0 min.
+2026-12-20T04:42:50+00:00 | Section 10: Neural network, NNEB, year, NINO3.4: 22127 pixels in 4 min.
+2026-12-20T04:47:04+00:00 | Section 10: Neural network, NNEB, year, TSA: 22127 pixels in 4 min.
+2026-12-20T04:51:17+00:00 | Section 10: Neural network, NNEB, year, AMM: 22127 pixels in 4 min.
+2026-12-20T04:53:36+00:00 | Section 10: Neural network, NNEB, rainy, NINO3.4: 22127 pixels in 2 min.
+2026-12-20T04:55:54+00:00 | Section 10: Neural network, NNEB, rainy, TSA: 22127 pixels in 2 min.
+2026-12-20T04:58:07+00:00 | Section 10: Neural network, NNEB, rainy, AMM: 22127 pixels in 2 min.
+2026-12-20T05:00:56+00:00 | Section 10: Neural network, NNEB, dry, NINO3.4: 22127 pixels in 3 min.
+2026-12-20T05:03:44+00:00 | Section 10: Neural network, NNEB, dry, TSA: 22127 pixels in 3 min.
+2026-12-20T05:06:28+00:00 | Section 10: Neural network, NNEB, dry, AMM: 22127 pixels in 3 min.
+2026-12-20T05:10:20+00:00 | Section 10: Neural network, INEB, year, NINO3.4: 21179 pixels in 4 min.
+2026-12-20T05:14:16+00:00 | Section 10: Neural network, INEB, year, TSA: 21179 pixels in 4 min.
+2026-12-20T05:18:04+00:00 | Section 10: Neural network, INEB, year, AMM: 21179 pixels in 4 min.
+2026-12-20T05:20:24+00:00 | Section 10: Neural network, INEB, rainy, NINO3.4: 21179 pixels in 2 min.
+2026-12-20T05:22:45+00:00 | Section 10: Neural network, INEB, rainy, TSA: 21179 pixels in 2 min.
+2026-12-20T05:24:58+00:00 | Section 10: Neural network, INEB, rainy, AMM: 21179 pixels in 2 min.
+2026-12-20T05:27:15+00:00 | Section 10: Neural network, INEB, dry, NINO3.4: 21179 pixels in 2 min.
+2026-12-20T05:29:29+00:00 | Section 10: Neural network, INEB, dry, TSA: 21179 pixels in 2 min.
+2026-12-20T05:31:48+00:00 | Section 10: Neural network, INEB, dry, AMM: 21179 pixels in 2 min.
+2026-12-20T05:33:27+00:00 | Section 10: Neural network, ENEB, year, NINO3.4: 8717 pixels in 2 min.
+2026-12-20T05:35:05+00:00 | Section 10: Neural network, ENEB, year, TSA: 8717 pixels in 2 min.
+2026-12-20T05:36:43+00:00 | Section 10: Neural network, ENEB, year, AMM: 8717 pixels in 2 min.
+2026-12-20T05:37:39+00:00 | Section 10: Neural network, ENEB, rainy, NINO3.4: 8717 pixels in 1 min.
+2026-12-20T05:38:36+00:00 | Section 10: Neural network, ENEB, rainy, TSA: 8717 pixels in 1 min.
+2026-12-20T05:39:26+00:00 | Section 10: Neural network, ENEB, rainy, AMM: 8717 pixels in 1 min.
+2026-12-20T05:40:33+00:00 | Section 10: Neural network, ENEB, dry, NINO3.4: 8717 pixels in 1 min.
+2026-12-20T05:41:40+00:00 | Section 10: Neural network, ENEB, dry, TSA: 8717 pixels in 1 min.
+2026-12-20T05:42:45+00:00 | Section 10: Neural network, ENEB, dry, AMM: 8717 pixels in 1 min.
+2026-12-20T06:22:00+00:00 | Section 10: Random Forest, NNEB, year, NINO3.4: 22127 pixels in 39 min.
+2026-12-20T07:01:16+00:00 | Section 10: Random Forest, NNEB, year, TSA: 22127 pixels in 39 min.
+2026-12-20T07:40:32+00:00 | Section 10: Random Forest, NNEB, year, AMM: 22127 pixels in 39 min.
+2026-12-20T07:49:19+00:00 | Section 10: Random Forest, NNEB, rainy, NINO3.4: 22127 pixels in 9 min.
+2026-12-20T07:58:08+00:00 | Section 10: Random Forest, NNEB, rainy, TSA: 22127 pixels in 9 min.
+2026-12-20T08:06:56+00:00 | Section 10: Random Forest, NNEB, rainy, AMM: 22127 pixels in 9 min.
+2026-12-20T08:23:02+00:00 | Section 10: Random Forest, NNEB, dry, NINO3.4: 22127 pixels in 16 min.
+2026-12-20T08:39:08+00:00 | Section 10: Random Forest, NNEB, dry, TSA: 22127 pixels in 16 min.
+2026-12-20T08:55:14+00:00 | Section 10: Random Forest, NNEB, dry, AMM: 22127 pixels in 16 min.
+2026-12-20T09:31:58+00:00 | Section 10: Random Forest, INEB, year, NINO3.4: 21179 pixels in 37 min.
+2026-12-20T10:08:45+00:00 | Section 10: Random Forest, INEB, year, TSA: 21179 pixels in 37 min.
+2026-12-20T10:45:33+00:00 | Section 10: Random Forest, INEB, year, AMM: 21179 pixels in 37 min.
+2026-12-20T10:55:19+00:00 | Section 10: Random Forest, INEB, rainy, NINO3.4: 21179 pixels in 10 min.
+2026-12-20T11:05:01+00:00 | Section 10: Random Forest, INEB, rainy, TSA: 21179 pixels in 10 min.
+2026-12-20T11:14:41+00:00 | Section 10: Random Forest, INEB, rainy, AMM: 21179 pixels in 10 min.
+2026-12-20T11:24:21+00:00 | Section 10: Random Forest, INEB, dry, NINO3.4: 21179 pixels in 10 min.
+2026-12-20T11:34:01+00:00 | Section 10: Random Forest, INEB, dry, TSA: 21179 pixels in 10 min.
+2026-12-20T11:43:42+00:00 | Section 10: Random Forest, INEB, dry, AMM: 21179 pixels in 10 min.
+2026-12-20T11:58:48+00:00 | Section 10: Random Forest, ENEB, year, NINO3.4: 8717 pixels in 15 min.
+2026-12-20T12:13:55+00:00 | Section 10: Random Forest, ENEB, year, TSA: 8717 pixels in 15 min.
+2026-12-20T12:29:02+00:00 | Section 10: Random Forest, ENEB, year, AMM: 8717 pixels in 15 min.
+2026-12-20T12:32:30+00:00 | Section 10: Random Forest, ENEB, rainy, NINO3.4: 8717 pixels in 3 min.
+2026-12-20T12:35:58+00:00 | Section 10: Random Forest, ENEB, rainy, TSA: 8717 pixels in 3 min.
+2026-12-20T12:39:25+00:00 | Section 10: Random Forest, ENEB, rainy, AMM: 8717 pixels in 3 min.
+2026-12-20T12:45:32+00:00 | Section 10: Random Forest, ENEB, dry, NINO3.4: 8717 pixels in 6 min.
+2026-12-20T12:51:39+00:00 | Section 10: Random Forest, ENEB, dry, TSA: 8717 pixels in 6 min.
+2026-12-20T12:57:45+00:00 | Section 10: Random Forest, ENEB, dry, AMM: 8717 pixels in 6 min.
+2026-12-20T13:02:57+00:00 | Section 10: 81 combinations of method, target, case and index; aggregated pixel RPSS over the no-index control positive in 19.
+2026-12-20T13:03:52+00:00 | Section 10: finished in 8 h 26 min.
+2026-12-20T13:03:52+00:00 | Closing: started (1 work units).
+2026-12-20T13:03:57+00:00 | Closing: finished in 0 min.
+2026-12-20T13:03:57+00:00 | end of the run | mode full | signature f5cb6b1860e6

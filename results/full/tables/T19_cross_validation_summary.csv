@@ -1,0 +1,13 @@
+﻿method,subset,minimum (%),median (%),maximum (%),combination of the maximum
+Ridge,27 combinations,-1.92108,1.6527,8.44703,"NINO3.4 → NNEB, dry season"
+Ridge,NNEB,-0.727652,2.59524,8.44703,"NINO3.4 → NNEB, dry season"
+Ridge,INEB,-1.34277,0.454538,2.56019,"NINO3.4 → INEB, dry season"
+Ridge,ENEB,-1.92108,2.12078,5.62522,"TSA → ENEB, rainy season"
+Random Forest,27 combinations,-6.82551,0.232302,7.39399,"NINO3.4 → NNEB, dry season"
+Random Forest,NNEB,-1.0822,2.56405,7.39399,"NINO3.4 → NNEB, dry season"
+Random Forest,INEB,-3.34294,-0.372758,2.08707,"NINO3.4 → INEB, dry season"
+Random Forest,ENEB,-6.82551,1.41242,5.12728,"NINO3.4 → ENEB, dry season"
+Neural network,27 combinations,-3.76653,1.36224,7.70686,"NINO3.4 → NNEB, dry season"
+Neural network,NNEB,-0.868088,2.83862,7.70686,"NINO3.4 → NNEB, dry season"
+Neural network,INEB,-1.87975,0.120047,2.67295,"NINO3.4 → INEB, dry season"
+Neural network,ENEB,-3.76653,2.04008,5.47038,"NINO3.4 → ENEB, rainy season"

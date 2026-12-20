@@ -1,0 +1,17 @@
+﻿item,choice
+"input (Ridge, Random Forest, neural network)",index at L*
+interaction with the month of the year,no
+index filter,raw
+device of the networks and the Random Forest,cuda (Quadro T1000 with Max-Q Design)
+training,"single, with the complete hydrological years of Jan/1981–Dec/2010"
+cross-validation (Section 4),"leaving 3 years out (the forecast year and one on each side), climatology, quartiles and L* recomputed in each round"
+networks per forecast (neural network),10
+hyperparameters: Ridge,"{""penalty_per_month"": 0.5}"
+hyperparameters: Random Forest,"{""depth"": 1, ""leaf"": 0.05, ""trees"": 500}"
+hyperparameters: Neural network,"{""hidden"": 4, ""decay"": 3.0, ""passes"": 300, ""activation"": ""tanh"", ""rate"": 0.01}"
+cuts (NNEB): final training,01/1981–12/2010 (30 years)
+cuts (NNEB): test,01/2011–12/2025 (15 years)
+cuts (INEB): final training,11/1981–10/2010 (29 years)
+cuts (INEB): test,11/2011–10/2025 (14 years)
+cuts (ENEB): final training,03/1981–02/2010 (29 years)
+cuts (ENEB): test,03/2011–02/2025 (14 years)

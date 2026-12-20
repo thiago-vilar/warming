@@ -1,0 +1,10 @@
+﻿target,case,test months,mean quantile,Q1 very dry (%),Q2 dry (%),Q3 wet (%),Q4 very wet (%)
+NNEB,hydrological year,180,0.471111,25.5556,32.2222,20.5556,21.6667
+NNEB,rainy season,75,0.492889,22.6667,26.6667,30.6667,20
+NNEB,dry season,105,0.455556,27.619,36.1905,13.3333,22.8571
+INEB,hydrological year,168,0.437897,33.9286,20.2381,25,20.8333
+INEB,rainy season,84,0.468254,34.5238,14.2857,26.1905,25
+INEB,dry season,84,0.40754,33.3333,26.1905,23.8095,16.6667
+ENEB,hydrological year,168,0.463095,27.9762,26.7857,25.5952,19.6429
+ENEB,rainy season,70,0.460476,25.7143,32.8571,21.4286,20
+ENEB,dry season,98,0.464966,29.5918,22.449,28.5714,19.3878

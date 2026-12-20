@@ -1,0 +1,1082 @@
+[
+  {
+    "shift (months)": 24,
+    "target": "NNEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 22.505558994130855
+  },
+  {
+    "shift (months)": 24,
+    "target": "INEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 8.16856170354907
+  },
+  {
+    "shift (months)": 24,
+    "target": "ENEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 8.658284437996397
+  },
+  {
+    "shift (months)": 24,
+    "target": "NNEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 26.62149572670909
+  },
+  {
+    "shift (months)": 24,
+    "target": "INEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 74.06769782066579
+  },
+  {
+    "shift (months)": 24,
+    "target": "ENEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 41.68278828032685
+  },
+  {
+    "shift (months)": 24,
+    "target": "NNEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.07292458048998257,
+    "area with RPSS > 0 under the null (%)": 36.84026419336103
+  },
+  {
+    "shift (months)": 24,
+    "target": "INEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.03372472011456278,
+    "area with RPSS > 0 under the null (%)": 26.99242978051511
+  },
+  {
+    "shift (months)": 24,
+    "target": "ENEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.11776303770186089,
+    "area with RPSS > 0 under the null (%)": 40.61364560519023
+  },
+  {
+    "shift (months)": 24,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 13.375848712466299
+  },
+  {
+    "shift (months)": 24,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 31.18413008548345
+  },
+  {
+    "shift (months)": 24,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 5.002396727579711
+  },
+  {
+    "shift (months)": 24,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 29.459353270143108
+  },
+  {
+    "shift (months)": 24,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 46.49909341854052
+  },
+  {
+    "shift (months)": 24,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 34.250109113744735
+  },
+  {
+    "shift (months)": 24,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 43.99384215091907
+  },
+  {
+    "shift (months)": 24,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 23.22174813006182
+  },
+  {
+    "shift (months)": 24,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 55.10028745976525
+  },
+  {
+    "shift (months)": 24,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 41.39535129202863
+  },
+  {
+    "shift (months)": 24,
+    "target": "INEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 20.284285290383114
+  },
+  {
+    "shift (months)": 24,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 27.44404943113247
+  },
+  {
+    "shift (months)": 24,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 34.44589257699363
+  },
+  {
+    "shift (months)": 24,
+    "target": "INEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 62.05864509618695
+  },
+  {
+    "shift (months)": 24,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 32.075495506622666
+  },
+  {
+    "shift (months)": 24,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 33.04079615919131
+  },
+  {
+    "shift (months)": 24,
+    "target": "INEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 23.53579050446367
+  },
+  {
+    "shift (months)": 24,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 48.024270904707784
+  },
+  {
+    "shift (months)": 153,
+    "target": "NNEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 74.32470181571753
+  },
+  {
+    "shift (months)": 153,
+    "target": "INEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 63.33856979983574
+  },
+  {
+    "shift (months)": 153,
+    "target": "ENEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 37.48680695784296
+  },
+  {
+    "shift (months)": 153,
+    "target": "NNEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 47.794877709318385
+  },
+  {
+    "shift (months)": 153,
+    "target": "INEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 31.384530456223988
+  },
+  {
+    "shift (months)": 153,
+    "target": "ENEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 41.18331279568096
+  },
+  {
+    "shift (months)": 153,
+    "target": "NNEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.13065475925421846,
+    "area with RPSS > 0 under the null (%)": 38.10174508853602
+  },
+  {
+    "shift (months)": 153,
+    "target": "INEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.1445636504556216,
+    "area with RPSS > 0 under the null (%)": 37.81592092728059
+  },
+  {
+    "shift (months)": 153,
+    "target": "ENEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.024484567201331173,
+    "area with RPSS > 0 under the null (%)": 44.699443689615684
+  },
+  {
+    "shift (months)": 153,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 47.226255154362164
+  },
+  {
+    "shift (months)": 153,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 60.11960200186327
+  },
+  {
+    "shift (months)": 153,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 42.69106845106777
+  },
+  {
+    "shift (months)": 153,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 62.13751657289397
+  },
+  {
+    "shift (months)": 153,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 39.90674315193311
+  },
+  {
+    "shift (months)": 153,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 59.07805421629325
+  },
+  {
+    "shift (months)": 153,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 26.03987281828185
+  },
+  {
+    "shift (months)": 153,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 28.445358821658832
+  },
+  {
+    "shift (months)": 153,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 29.82463334967835
+  },
+  {
+    "shift (months)": 153,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 46.32760339265896
+  },
+  {
+    "shift (months)": 153,
+    "target": "INEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 38.96189766020274
+  },
+  {
+    "shift (months)": 153,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 25.31685672378903
+  },
+  {
+    "shift (months)": 153,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 39.45332288025112
+  },
+  {
+    "shift (months)": 153,
+    "target": "INEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 22.060384974759646
+  },
+  {
+    "shift (months)": 153,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 31.1398748264968
+  },
+  {
+    "shift (months)": 153,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.6056988842406127,
+    "area with RPSS > 0 under the null (%)": 18.07582853949445
+  },
+  {
+    "shift (months)": 153,
+    "target": "INEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.8428501757006273,
+    "area with RPSS > 0 under the null (%)": 24.983849663911588
+  },
+  {
+    "shift (months)": 153,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.45770343881006237,
+    "area with RPSS > 0 under the null (%)": 49.992492207875216
+  },
+  {
+    "shift (months)": 282,
+    "target": "NNEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 3.5718296962905822
+  },
+  {
+    "shift (months)": 282,
+    "target": "INEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 35.45914305390909
+  },
+  {
+    "shift (months)": 282,
+    "target": "ENEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 37.30030504701879
+  },
+  {
+    "shift (months)": 282,
+    "target": "NNEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 27.39514031478222
+  },
+  {
+    "shift (months)": 282,
+    "target": "INEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 20.23640379281859
+  },
+  {
+    "shift (months)": 282,
+    "target": "ENEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 37.90375094066286
+  },
+  {
+    "shift (months)": 282,
+    "target": "NNEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 33.070340115852154
+  },
+  {
+    "shift (months)": 282,
+    "target": "INEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 29.578821079989503
+  },
+  {
+    "shift (months)": 282,
+    "target": "ENEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 41.82204602432926
+  },
+  {
+    "shift (months)": 282,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 9.471114284727443
+  },
+  {
+    "shift (months)": 282,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 64.78095926876011
+  },
+  {
+    "shift (months)": 282,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 52.08183424583341
+  },
+  {
+    "shift (months)": 282,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 15.988454728771078
+  },
+  {
+    "shift (months)": 282,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 16.921439005178552
+  },
+  {
+    "shift (months)": 282,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 26.99946079002673
+  },
+  {
+    "shift (months)": 282,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 29.017623281719725
+  },
+  {
+    "shift (months)": 282,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 3.380419448709972
+  },
+  {
+    "shift (months)": 282,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 34.65853561652901
+  },
+  {
+    "shift (months)": 282,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 8.220538570513495
+  },
+  {
+    "shift (months)": 282,
+    "target": "INEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 29.701859538490385
+  },
+  {
+    "shift (months)": 282,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 34.116959270754855
+  },
+  {
+    "shift (months)": 282,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 27.13270767397691
+  },
+  {
+    "shift (months)": 282,
+    "target": "INEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 35.34845308754835
+  },
+  {
+    "shift (months)": 282,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 31.37654365005904
+  },
+  {
+    "shift (months)": 282,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 35.00367904588465
+  },
+  {
+    "shift (months)": 282,
+    "target": "INEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 57.37177100416631
+  },
+  {
+    "shift (months)": 282,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 34.02627654006579
+  },
+  {
+    "shift (months)": 411,
+    "target": "NNEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 37.855931090947756
+  },
+  {
+    "shift (months)": 411,
+    "target": "INEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 44.85685127661282
+  },
+  {
+    "shift (months)": 411,
+    "target": "ENEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 51.99358999436271
+  },
+  {
+    "shift (months)": 411,
+    "target": "NNEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 30.270167887211926
+  },
+  {
+    "shift (months)": 411,
+    "target": "INEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 33.02210330294061
+  },
+  {
+    "shift (months)": 411,
+    "target": "ENEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 32.583374230307
+  },
+  {
+    "shift (months)": 411,
+    "target": "NNEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 43.091546265262075
+  },
+  {
+    "shift (months)": 411,
+    "target": "INEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 41.52364297060503
+  },
+  {
+    "shift (months)": 411,
+    "target": "ENEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 43.16884676985283
+  },
+  {
+    "shift (months)": 411,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 77.40866310313086
+  },
+  {
+    "shift (months)": 411,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 50.08843521867948
+  },
+  {
+    "shift (months)": 411,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 75.73280979962266
+  },
+  {
+    "shift (months)": 411,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 43.964638619998055
+  },
+  {
+    "shift (months)": 411,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 29.421612327484024
+  },
+  {
+    "shift (months)": 411,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 31.721561586270496
+  },
+  {
+    "shift (months)": 411,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 60.46434960327923
+  },
+  {
+    "shift (months)": 411,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 46.35612091062938
+  },
+  {
+    "shift (months)": 411,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 53.94370212642084
+  },
+  {
+    "shift (months)": 411,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 22.39560404632695
+  },
+  {
+    "shift (months)": 411,
+    "target": "INEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 29.37259880430191
+  },
+  {
+    "shift (months)": 411,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 46.08311263606699
+  },
+  {
+    "shift (months)": 411,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 27.34248884181496
+  },
+  {
+    "shift (months)": 411,
+    "target": "INEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 34.751498518111056
+  },
+  {
+    "shift (months)": 411,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 15.179882801313427
+  },
+  {
+    "shift (months)": 411,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.14299708429068725,
+    "area with RPSS > 0 under the null (%)": 44.572537328074205
+  },
+  {
+    "shift (months)": 411,
+    "target": "INEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 1.151215941415492,
+    "area with RPSS > 0 under the null (%)": 33.04479798319899
+  },
+  {
+    "shift (months)": 411,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 38.075629719715046
+  },
+  {
+    "shift (months)": 540,
+    "target": "NNEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 71.81278645551268
+  },
+  {
+    "shift (months)": 540,
+    "target": "INEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 52.666036940195774
+  },
+  {
+    "shift (months)": 540,
+    "target": "ENEB",
+    "case": "year",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 67.56061962856188
+  },
+  {
+    "shift (months)": 540,
+    "target": "NNEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 41.91755652913587
+  },
+  {
+    "shift (months)": 540,
+    "target": "INEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 54.0475269605053
+  },
+  {
+    "shift (months)": 540,
+    "target": "ENEB",
+    "case": "year",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 54.44830700672307
+  },
+  {
+    "shift (months)": 540,
+    "target": "NNEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 48.77232635330625
+  },
+  {
+    "shift (months)": 540,
+    "target": "INEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 49.933091338241155
+  },
+  {
+    "shift (months)": 540,
+    "target": "ENEB",
+    "case": "year",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 40.023144320369624
+  },
+  {
+    "shift (months)": 540,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 40.679553800851764
+  },
+  {
+    "shift (months)": 540,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 52.12301791476355
+  },
+  {
+    "shift (months)": 540,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 45.731599757575346
+  },
+  {
+    "shift (months)": 540,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 47.23225524329918
+  },
+  {
+    "shift (months)": 540,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 42.82178495968899
+  },
+  {
+    "shift (months)": 540,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 52.05156514012145
+  },
+  {
+    "shift (months)": 540,
+    "target": "NNEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 26.991135387829846
+  },
+  {
+    "shift (months)": 540,
+    "target": "INEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 29.136258901915742
+  },
+  {
+    "shift (months)": 540,
+    "target": "ENEB",
+    "case": "rainy",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 31.24840053629486
+  },
+  {
+    "shift (months)": 540,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 68.8838206861433
+  },
+  {
+    "shift (months)": 540,
+    "target": "INEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 42.97101436038225
+  },
+  {
+    "shift (months)": 540,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "NINO3.4",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 80.26085070864977
+  },
+  {
+    "shift (months)": 540,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 26.531112542490934
+  },
+  {
+    "shift (months)": 540,
+    "target": "INEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 62.2984139910693
+  },
+  {
+    "shift (months)": 540,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "TSA",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 52.13322606816721
+  },
+  {
+    "shift (months)": 540,
+    "target": "NNEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 40.399442897180016
+  },
+  {
+    "shift (months)": 540,
+    "target": "INEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 49.29880691447848
+  },
+  {
+    "shift (months)": 540,
+    "target": "ENEB",
+    "case": "dry",
+    "index": "AMM",
+    "area with significant gain under the null (%)": 0.0,
+    "area with RPSS > 0 under the null (%)": 46.92539750742275
+  }
+]

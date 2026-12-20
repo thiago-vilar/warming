@@ -1,0 +1,7 @@
+﻿method,event,months,observed frequency (%),Brier,Brier of the climatology (25%),pooled reliability (lower is better),pooled resolution (higher is better),uncertainty
+Ridge,very dry (Q1),3096,29.0698,0.208995,0.207849,0.00348123,0.000913104,0.206193
+Ridge,very wet (Q4),3096,20.7364,0.166705,0.166182,0.00256584,0.000670681,0.164364
+Random Forest,very dry (Q1),3096,29.0698,0.210535,0.207849,0.00506579,0.0011022,0.206193
+Random Forest,very wet (Q4),3096,20.7364,0.173055,0.166182,0.0080202,0.000597209,0.164364
+Neural network,very dry (Q1),3096,29.0698,0.209166,0.207849,0.00380136,0.0010472,0.206193
+Neural network,very wet (Q4),3096,20.7364,0.170048,0.166182,0.00565133,0.000401119,0.164364

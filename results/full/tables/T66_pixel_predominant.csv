@@ -1,0 +1,109 @@
+﻿method,target,case,index,"area where it has the highest RPSS, positive (%)",mean RPSS where it predominates (%)
+Ridge,NNEB,hydrological year,NINO3.4,45.2783,2.40217
+Ridge,NNEB,hydrological year,TSA,39.2785,2.34998
+Ridge,NNEB,hydrological year,AMM,8.45278,0.568759
+Ridge,NNEB,hydrological year,none,6.99041,
+Ridge,INEB,hydrological year,NINO3.4,17.2337,0.583421
+Ridge,INEB,hydrological year,TSA,9.19725,0.741891
+Ridge,INEB,hydrological year,AMM,56.0486,0.385853
+Ridge,INEB,hydrological year,none,17.5204,
+Ridge,ENEB,hydrological year,NINO3.4,38.3863,1.2044
+Ridge,ENEB,hydrological year,TSA,17.0914,1.80474
+Ridge,ENEB,hydrological year,AMM,29.913,0.46811
+Ridge,ENEB,hydrological year,none,14.6093,
+Ridge,NNEB,rainy season,NINO3.4,11.6455,1.83439
+Ridge,NNEB,rainy season,TSA,65.248,4.74869
+Ridge,NNEB,rainy season,AMM,8.66537,0.882341
+Ridge,NNEB,rainy season,none,14.4411,
+Ridge,INEB,rainy season,NINO3.4,16.774,0.99007
+Ridge,INEB,rainy season,TSA,71.3039,1.0976
+Ridge,INEB,rainy season,AMM,1.07441,0.460056
+Ridge,INEB,rainy season,none,10.8477,
+Ridge,ENEB,rainy season,NINO3.4,17.2864,1.0757
+Ridge,ENEB,rainy season,TSA,42.3127,3.25747
+Ridge,ENEB,rainy season,AMM,21.6258,0.420341
+Ridge,ENEB,rainy season,none,18.7751,
+Ridge,NNEB,dry season,NINO3.4,64.1499,4.04365
+Ridge,NNEB,dry season,TSA,15.8796,1.93129
+Ridge,NNEB,dry season,AMM,15.8787,1.57546
+Ridge,NNEB,dry season,none,4.09169,
+Ridge,INEB,dry season,NINO3.4,7.3464,0.764732
+Ridge,INEB,dry season,TSA,21.8805,1.2825
+Ridge,INEB,dry season,AMM,49.9543,1.1406
+Ridge,INEB,dry season,none,20.8188,
+Ridge,ENEB,dry season,NINO3.4,51.1213,1.71975
+Ridge,ENEB,dry season,TSA,11.8145,1.48887
+Ridge,ENEB,dry season,AMM,16.5275,0.773522
+Ridge,ENEB,dry season,none,20.5367,
+Random Forest,NNEB,hydrological year,NINO3.4,25.8823,2.1448
+Random Forest,NNEB,hydrological year,TSA,40.5625,2.23596
+Random Forest,NNEB,hydrological year,AMM,18.9879,1.25254
+Random Forest,NNEB,hydrological year,none,14.5673,
+Random Forest,INEB,hydrological year,NINO3.4,11.6239,0.625629
+Random Forest,INEB,hydrological year,TSA,24.7158,1.14434
+Random Forest,INEB,hydrological year,AMM,36.3646,0.655255
+Random Forest,INEB,hydrological year,none,27.2958,
+Random Forest,ENEB,hydrological year,NINO3.4,15.5121,1.12505
+Random Forest,ENEB,hydrological year,TSA,26.7952,1.90708
+Random Forest,ENEB,hydrological year,AMM,27.3405,0.719178
+Random Forest,ENEB,hydrological year,none,30.3522,
+Random Forest,NNEB,rainy season,NINO3.4,2.8527,1.59892
+Random Forest,NNEB,rainy season,TSA,54.6811,4.44258
+Random Forest,NNEB,rainy season,AMM,19.4777,1.51716
+Random Forest,NNEB,rainy season,none,22.9885,
+Random Forest,INEB,rainy season,NINO3.4,19.3477,0.999522
+Random Forest,INEB,rainy season,TSA,41.9353,1.19685
+Random Forest,INEB,rainy season,AMM,1.66711,0.857358
+Random Forest,INEB,rainy season,none,37.0499,
+Random Forest,ENEB,rainy season,NINO3.4,9.32183,1.25552
+Random Forest,ENEB,rainy season,TSA,27.0361,2.59308
+Random Forest,ENEB,rainy season,AMM,26.3379,1.27405
+Random Forest,ENEB,rainy season,none,37.3041,
+Random Forest,NNEB,dry season,NINO3.4,56.184,4.04199
+Random Forest,NNEB,dry season,TSA,19.0631,1.74483
+Random Forest,NNEB,dry season,AMM,18.381,1.85654
+Random Forest,NNEB,dry season,none,6.37191,
+Random Forest,INEB,dry season,NINO3.4,5.90374,1.02715
+Random Forest,INEB,dry season,TSA,26.0671,2.06475
+Random Forest,INEB,dry season,AMM,35.8175,1.59296
+Random Forest,INEB,dry season,none,32.2116,
+Random Forest,ENEB,dry season,NINO3.4,21.5463,1.95884
+Random Forest,ENEB,dry season,TSA,27.2785,2.26062
+Random Forest,ENEB,dry season,AMM,12.7364,1.13125
+Random Forest,ENEB,dry season,none,38.4388,
+Neural network,NNEB,hydrological year,NINO3.4,44.3802,2.45209
+Neural network,NNEB,hydrological year,TSA,35.2716,2.57357
+Neural network,NNEB,hydrological year,AMM,9.98505,0.758634
+Neural network,NNEB,hydrological year,none,10.3632,
+Neural network,INEB,hydrological year,NINO3.4,10.6844,0.654422
+Neural network,INEB,hydrological year,TSA,22.3783,1.02102
+Neural network,INEB,hydrological year,AMM,43.3614,0.448783
+Neural network,INEB,hydrological year,none,23.576,
+Neural network,ENEB,hydrological year,NINO3.4,30.2459,1.29332
+Neural network,ENEB,hydrological year,TSA,17.3015,1.83031
+Neural network,ENEB,hydrological year,AMM,32.888,0.534955
+Neural network,ENEB,hydrological year,none,19.5646,
+Neural network,NNEB,rainy season,NINO3.4,8.88173,1.67498
+Neural network,NNEB,rainy season,TSA,61.9883,4.48605
+Neural network,NNEB,rainy season,AMM,10.4374,0.980111
+Neural network,NNEB,rainy season,none,18.6925,
+Neural network,INEB,rainy season,NINO3.4,23.3525,0.857354
+Neural network,INEB,rainy season,TSA,51.3936,1.05247
+Neural network,INEB,rainy season,AMM,2.81977,0.679752
+Neural network,INEB,rainy season,none,22.4341,
+Neural network,ENEB,rainy season,NINO3.4,15.4714,1.11628
+Neural network,ENEB,rainy season,TSA,39.2766,2.87857
+Neural network,ENEB,rainy season,AMM,18.0972,0.568635
+Neural network,ENEB,rainy season,none,27.1549,
+Neural network,NNEB,dry season,NINO3.4,64.6717,4.22389
+Neural network,NNEB,dry season,TSA,15.1167,2.26832
+Neural network,NNEB,dry season,AMM,15.4842,1.91701
+Neural network,NNEB,dry season,none,4.72737,
+Neural network,INEB,dry season,NINO3.4,6.04025,0.905425
+Neural network,INEB,dry season,TSA,29.9282,1.92706
+Neural network,INEB,dry season,AMM,42.3778,1.30315
+Neural network,INEB,dry season,none,21.6538,
+Neural network,ENEB,dry season,NINO3.4,38.4568,1.87924
+Neural network,ENEB,dry season,TSA,13.2095,1.63081
+Neural network,ENEB,dry season,AMM,14.1832,0.860822
+Neural network,ENEB,dry season,none,34.1505,

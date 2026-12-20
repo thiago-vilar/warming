@@ -1,0 +1,7 @@
+﻿target,season,weighted mean (mm/month),P10 of the cells (mm/month),P90 of the cells (mm/month)
+NNEB,rainy,174.886,90.8162,290.052
+NNEB,dry,29.9187,11.7987,53.5564
+INEB,rainy,124.406,76.7323,179.516
+INEB,dry,20.0135,7.08528,35.3223
+ENEB,rainy,103.302,50.3325,176.161
+ENEB,dry,48.6035,26.4683,84.1206

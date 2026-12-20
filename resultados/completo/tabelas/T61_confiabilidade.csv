@@ -1,7 +1,0 @@
-﻿método,evento,meses,frequência observada (%),Brier,Brier da climatologia (25 %),confiabilidade agrupada (menor é melhor),resolução agrupada (maior é melhor),incerteza
-Ridge,muito seco (Q1),3096,29.0698,0.208995,0.207849,0.00348123,0.000913104,0.206193
-Ridge,muito chuvoso (Q4),3096,20.7364,0.166705,0.166182,0.00256584,0.000670681,0.164364
-Random Forest,muito seco (Q1),3096,29.0698,0.210535,0.207849,0.00506579,0.0011022,0.206193
-Random Forest,muito chuvoso (Q4),3096,20.7364,0.173055,0.166182,0.0080202,0.000597209,0.164364
-Rede neural,muito seco (Q1),3096,29.0698,0.209166,0.207849,0.00380136,0.0010472,0.206193
-Rede neural,muito chuvoso (Q4),3096,20.7364,0.170048,0.166182,0.00565133,0.000401119,0.164364

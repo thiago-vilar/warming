@@ -69,11 +69,11 @@ Each role is a calendar window common to the three targets, and only hydrologica
 
 In the forecast files, `assigned` is the model with the index at the assigned lag L*, `control` is the same model without the index, and `L1` is the model with the index at lag 1 (diagnostic). Sample files hold the observed test classes (`cl`) and hydrological years (`h`).
 
-A Portuguese version of this repository, with the same code and results, is at <https://github.com/thiago-vilar/climate>. The random seeds are derived from the task labels of that first version (function `legacy_label` in the notebook), so both versions draw the same random numbers.
+Each random seed is derived from a fixed task label (function `legacy_label` in the notebook), kept from the first version of the code so that the reported numbers are reproduced exactly.
 
 ## Environment
 
-Reference run: Windows 11, Python 3.13.15, PyTorch 2.14.1 with CUDA 12.6 on an NVIDIA Quadro T1000 GPU; 12 cores, 10 used. The pilot was also run on Linux (Python 3.13.18, CPU only), together with the Portuguese version on the same machine: all 72 tables matched number for number.
+Reference run: Windows 11, Python 3.13.15, PyTorch 2.14.1 with CUDA 12.6 on an NVIDIA Quadro T1000 GPU; 12 cores, 10 used. The pilot was also run on Linux (Python 3.13.18, CPU only).
 
 The commands below are for PowerShell, inside the repository folder. They call the environment's Python directly, without `Activate.ps1`. On Linux or macOS, replace `.\.venv\Scripts\python.exe` with `.venv/bin/python`.
 

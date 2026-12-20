@@ -73,7 +73,7 @@ A Portuguese version of this repository, with the same code and results, is at <
 
 ## Environment
 
-Reference run: Windows 11, Python 3.13.15, PyTorch 2.14.1 with CUDA 12.6 on an NVIDIA Quadro T1000 GPU; 12 cores, 10 used. The pilot was also checked on Linux with Python 3.13.17.
+Reference run: Windows 11, Python 3.13.15, PyTorch 2.14.1 with CUDA 12.6 on an NVIDIA Quadro T1000 GPU; 12 cores, 10 used. The pilot was also run on Linux (Python 3.13.18, CPU only), together with the Portuguese version on the same machine: all 72 tables matched number for number.
 
 The commands below are for PowerShell, inside the repository folder. They call the environment's Python directly, without `Activate.ps1`. On Linux or macOS, replace `.\.venv\Scripts\python.exe` with `.venv/bin/python`.
 

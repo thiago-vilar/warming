@@ -6,7 +6,6 @@ authors:
   - family-names: "Vilar"
     given-names: "Thiago Cabral"
     affiliation: "Department of Oceanography, Federal University of Pernambuco"
-    email: "thiago.vilar@ufpe.br"
     orcid: "https://orcid.org/0009-0005-6181-5961"
   - family-names: "Veleda"
     given-names: "Doris"
@@ -16,6 +15,15 @@ authors:
     given-names: "Thiago Luiz do Vale"
     affiliation: "Department of Oceanography, Federal University of Pernambuco"
     orcid: "https://orcid.org/0000-0001-5326-4622"
+abstract: >-
+  Notebook, runner, release check and article scripts of a study that tests whether lagged
+  associations between three ocean indices (NINO3.4, TSA and AMM) and monthly CHIRPS rainfall in
+  three regions of Northeast Brazil (NNEB, INEB and ENEB) translate into out-of-sample monthly
+  quartile forecast skill (test 2011-2025). Ridge regression, a Random Forest and a dense neural
+  network are each compared with the same model without the index (RPSS, circular-shift test with
+  517 shifts, Benjamini-Hochberg). Includes the full results of the reference run (tables, figures,
+  stored forecasts, pixel maps and a SHA-256 manifest). Input data are downloaded by the notebook
+  from CHIRPS, NOAA PSL and IBGE.
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-20"

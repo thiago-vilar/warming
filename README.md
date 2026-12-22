@@ -31,7 +31,7 @@ Numbers from the published full run (tables in `results/full/tables`; release ch
   - NINO3.4 four months ahead, NNEB dry season, all three models: RPSS over the control of 9.5% (Ridge), 7.1% (Random Forest) and 9.0% (neural network), CI95 above zero in all three, p = 0.002, q = 0.052. Each standard deviation of NINO3.4 raises the Ridge probability of a very dry month by 11.6 percentage points.
   - TSA two months ahead, NNEB rainy season, all three models: RPSS of 2.9% to 4.3%, p from 0.025 to 0.039, CI95 including zero.
   - NINO3.4 four months ahead, NNEB hydrological year: Ridge (3.3%) and neural network (3.4%).
-- **TSA and the eastern coast (ENEB):** the strongest training correlation of the study (r = 0.38, TSA eight months ahead, rainy season) gave no gain in the test (RPSS from −2.2% to −4.9%). In the test period the correlation peaked one to four months ahead (0.36 to 0.41) and fell to 0.18 at eight months. The diagnostics are in `article/tsa_eneb.py`.
+- **TSA and the eastern coast (ENEB):** the strongest training correlation on this coast (r = 0.38, TSA eight months ahead, rainy season) gave no gain in the test (RPSS from −2.2% to −4.9%). In the test period the correlation peaked one to four months ahead (0.36 to 0.41) and fell to 0.18 at eight months. The diagnostics are in `article/tsa_eneb.py`.
 - **Models:** two of the 81 pairwise model comparisons had q < 0.05, both favouring Ridge in combinations without gain. Ridge had the lowest false-positive rate under the null (4.1%; neural network 5.7%; Random Forest 8.0%).
 - **Reading:** a lagged association did not always imply monthly forecast skill with single indices. Absence of confirmation is not absence of effect.
 

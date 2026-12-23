@@ -1,0 +1,2 @@
+results/full/**/*.csv text eol=crlf
+results/full/**/*.json text eol=crlf

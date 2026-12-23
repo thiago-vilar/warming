@@ -25,10 +25,10 @@ abstract: >-
   stored forecasts, pixel maps and a SHA-256 manifest). Input data are downloaded by the notebook
   from CHIRPS, NOAA PSL and IBGE.
 license: MIT
-version: "1.0.0"
-date-released: "2026-12-20"
+version: "1.0.1"
+date-released: "2026-12-23"
 repository-code: "https://github.com/thiago-vilar/warming"
-doi: "10.5281/zenodo.25462270"
+doi: "10.5281/zenodo.25462269"
 keywords:
   - "Northeast Brazil"
   - "monthly rainfall"
